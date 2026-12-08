@@ -14,3 +14,5 @@ metadata:
 | 2026-12-08 | S24 | VERIFIED | 실적콜 일정 공지 2026-11-19 | 2026-12-18 |
 
 추가 점검은 새 행에 기록. NO_CHANGE, FAILED, UPDATED, SCHEDULE_CHANGED, VERIFIED 상태 사용. 확인 실패 시 이전 성공 확인일 유지.
+
+| 2026-12-08 | SEC 13F | PARTIAL | 16개 운용사 21개 SEC 공시 인덱스 확인, 원본 XML 다운로드 실패; 직접 링크 및 수동 스크립트 등록 | 2027-02-01, 원본은 수동 재시도 |

@@ -10,3 +10,5 @@
 [[sources]] — 원문 출처와 데이터 날짜
 [[release-calendar]] — 발표 예정일/실제 발표일/다음 내부 점검
 [[check-log]] — 원문 점검 및 갱신 이력
+
+[[investor-13f]] — 유명 투자 운용사 SEC 13F 원문 및 공시 일정
