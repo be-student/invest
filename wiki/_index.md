@@ -1,0 +1,12 @@
+# Knowledge wiki index
+갱신 2026-12-08 KST. 공식 Anthropic Wiki 방식의 로컬 Git 적용.
+
+## 산업 지식
+[[ai-usage-and-spend]] — OpenRouter, Ramp, Menlo 토큰·실결제·모델 믹스
+[[ai-efficiency]] — 동일 성능 추론·학습 비용, METR, 반례
+[[memory-and-cloud]] — HBM/DRAM/NAND/HBF 및 빅테크 설비투자, 가치 이동
+[[investment-thesis]] — 연구 가설, 수요 모형, 반증 조건
+## 출처 및 추적
+[[sources]] — 원문 출처와 데이터 날짜
+[[release-calendar]] — 발표 예정일/실제 발표일/다음 내부 점검
+[[check-log]] — 원문 점검 및 갱신 이력
