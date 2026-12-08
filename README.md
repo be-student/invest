@@ -1,6 +1,6 @@
 # AI 성장 가속화와 토큰 경제학 — 투자 연구 기준서
 
-최초 작성·자료 확인일: **2026-12-08 (KST)**. 이 문서는 산업 분석을 위한 연구 노트이며, 개인 투자내역이나 매매 추천은 포함하지 않는다. 공개 자료의 관측치·추정치·회사 주장·가설을 분리한다. B=10억, T=1조, M=100만. 금액 USD.
+최초 작성·자료 확인일: **2026-12-08 (KST)**. 문서 최종 갱신일: **2026-12-08 (KST)**. 이 문서는 산업 분석을 위한 연구 노트이며, 개인 투자내역이나 매매 추천은 포함하지 않는다. 공개 자료의 관측치·추정치·회사 주장·가설을 분리한다. B=10억, T=1조, M=100만. 금액 USD.
 
 ## 1. 연구 가설
 
@@ -153,32 +153,31 @@ Amazon 2026 Q3 SEC 공시 [S17]: 2026 현금 CapEx 약 $220B 전망. Alphabet 20
 
 ## 8. 출처 레지스트리 (원문 링크)
 
-등급: A=공시·원자료·공식 보고(자체 주장과 회계 검증 여부는 별도), B=연구·시장 추정, C=보도·2차 자료. 최신 확인일은 모든 항목 2026-12-08이며, 링크에 표시된 데이터 시각과 다를 수 있다. 동적 페이지의 수치는 위에 별도 스냅샷으로 기록했다.
+등급: A=공시·원자료·공식 보고(자체 주장과 회계 검증 여부는 별도), B=연구·시장 추정, C=보도·2차 자료. 초기 수집 기록의 확인일은 2026-12-08이며, 아래 날짜는 기존 기록을 구조화한 것이다. 이번 형식 변경은 원문을 다시 조회한 것이 아니다. 발행일·관측일·확인일·문서 반영일을 구분한다. 다음 점검일은 내부 계획일이며 발표 확정일이나 자동 실행 예약을 의미하지 않는다. 일자 미확인 자료는 확인 가능한 정밀도만 기록한다. 동적 페이지의 수치는 위에 별도 스냅샷으로 기록했다.
 
-| ID | 출처 / 원문 | 기준일 | 등급·범위 | 재확인 |
-|---|---|---|---|---|
-| S01 | [OpenRouter Rankings](https://openrouter.ai/rankings) | 2026-12-06 데이터 | A, 플랫폼 처리 토큰 | 주간 |
-| S02 | [06.ai OpenRouter tracker](https://06.ai/trackers/openrouter/) | 2026-12-07 갱신 | B, 공개가격 기반 지출 추정 | 주간 |
-| S03 | [Menlo 2026 State of Enterprise AI](https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/) | 2026-11 | B, VC 조사·시장 추정 | 새 보고서 |
-| S04 | [Stanford AI Index 2025 R&D](https://hai.stanford.edu/ai-index/2025-ai-index-report/research-and-development) | 2025 보고서 | B, 벤치마크·가격 연구 | 연간 |
-| S05 | [Algorithmic Progress in Language Models, arXiv:2403.05812](https://arxiv.org/abs/2403.05812) | 2024-03 | B, 역사적 고정성능 학습 연산량 추정 | 새 연구 |
-| S06 | [DeepSeek-V3 Technical Report, arXiv:2412.19437](https://arxiv.org/abs/2412.19437) | 2024-12-27 | A, 개발사 자체 최종학습 보고 | 새 모델 |
-| S07 | [Epoch AI Trends](https://epoch.ai/trends) | 2026-11-05 갱신 표시 | B, 동적 추세 추정 | 월간 |
-| S08 | [Epoch AI: How much does it cost to train frontier AI models?](https://epoch.ai/publications/how-much-does-it-cost-to-train-frontier-ai-models) | 2024 | B, 훈련비·개발비 추정 | 새 연구 |
-| S09 | [METR Q4 2026 capability update](https://metr.substack.com/p/2026-11-20-q4-2026-capability-update) | 2026-11-20 | A, 연구팀 측정; 불확실성 있음 | 새 평가 |
-| S10 | [OECD Economic Outlook: Adopting AI](https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html) | 2026-12 | B, 성능보정 비용 분석 | 반기 |
-| S11 | [DRAMeXchange](https://www.dramexchange.com/) | 2026-12-07 | B, 시장 참고 현물가 | 거래일 |
-| S12 | [TrendForce NAND Flash Price Trends](https://www.trendforce.com/price/flash/flash_contract) | 2026-11-30 | B, 현물·고정가(일부 유료) | 주간/월간 |
-| S13 | [TrendForce: Cuts to Chinese CSP Demand](https://www.trendforce.com/presscenter/news/20261125-13321.html) | 2026-11-25 | B, 2027 전망 | 새 보고서 |
-| S14 | [TrendForce: Memory Share of CSP CapEx](https://www.trendforce.com/presscenter/news/20260825-13198.html) | 2026-08-25 | B, 업계 합산 전망 | 분기 |
-| S15 | [Sandisk/SK hynix: First HBF OCP Specification](https://www.sandisk.com/company/newsroom/press-releases/2026/2026-08-03-Sandisk-and-sk-hynix-advance-global-standardization-of-hbf) | 2026-08-03 | A, 표준화 발표; 양산 검증 아님 | 새 발표 |
-| S16 | [서울경제: November DRAM/NAND contract prices](https://dcb0ucee30q2g.cloudfront.net/market/2026/11/30/dram-price-growth-slows-to-18-percent-in-november-as-nand) | 2026-11-30 | C, DRAMeXchange 인용 보도 | 월간 |
-| S17 | [Amazon 2026 Q3 10-Q (SEC)](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm) | 2026-09-30 종료 분기 | A, 공시·가이던스 | 분기 |
-| S18 | [Alphabet 2026 Q3 Earnings Call](https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx) | 2026-10 | A, 회사 실적콜·경영진 설명 | 분기 |
-
-| S19 | [Ramp AI Index](https://ramp.com/data/ai-index) | 2026-10 월간 / 2026-11-27 주간 | A, 자체 결제·관측 사용량 데이터; 표본 편향 | 주간/월간 |
-| S20 | [November 2026 Ramp AI Index](https://ramp.com/data/ai-index-nov-2026) | 2026-11 발표 | A, 자체 데이터 분석 및 해석 | 월간 |
-| S21 | [Ramp Winter 2026 Business Spending Report](https://ramp.com/reports/2026-winter-business-spending-report) | 2026년 겨울판 | A, 자체 거래 데이터 보고서 | 신규 보고서 |
+| ID | 출처 / 원문 | 데이터 기준일 | 등급·범위 | 재확인 주기 | 발행일 / 원문 갱신일 | 최종 원문 확인일 (KST) | 문서 반영일 (KST) | 다음 점검 예정일 (KST) |
+|---|---|---|---|---|---|---|---|---|
+| S01 | [OpenRouter Rankings](https://openrouter.ai/rankings) | 2026-12-06 데이터 | A, 플랫폼 처리 토큰 | 주간 | 동적 페이지; 미확인 | 2026-12-08 (초기 수집 기록) | 2026-12-08 | 2026-12-15 |
+| S02 | [06.ai OpenRouter tracker](https://06.ai/trackers/openrouter/) | 2026-12-07 갱신 | B, 공개가격 기반 지출 추정 | 주간 | 동적 페이지; 갱신 2026-12-07 | 2026-12-08 (초기 수집 기록) | 2026-12-08 | 2026-12-15 |
+| S03 | [Menlo 2026 State of Enterprise AI](https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/) | 2026-11 | B, VC 조사·시장 추정 | 새 보고서 | 2026-11 (일자 미확인) | 2026-12-08 (초기 수집 기록) | 2026-12-08 | 2027-01-08 (신규 보고서 확인) |
+| S04 | [Stanford AI Index 2025 R&D](https://hai.stanford.edu/ai-index/2025-ai-index-report/research-and-development) | 2025 보고서 | B, 벤치마크·가격 연구 | 연간 | 2025 (월·일 미확인) | 2026-12-08 (초기 수집 기록) | 2026-12-08 | 2027-01-08 (신규판 확인) |
+| S05 | [Algorithmic Progress in Language Models, arXiv:2403.05812](https://arxiv.org/abs/2403.05812) | 2024-03 | B, 역사적 고정성능 학습 연산량 추정 | 새 연구 | 2024-03 (일자 미확인) | 2026-12-08 (초기 수집 기록) | 2026-12-08 | 2027-01-08 |
+| S06 | [DeepSeek-V3 Technical Report, arXiv:2412.19437](https://arxiv.org/abs/2412.19437) | 2024-12-27 | A, 개발사 자체 최종학습 보고 | 새 모델 | 2024-12-27 | 2026-12-08 (초기 수집 기록) | 2026-12-08 | 2027-01-08 |
+| S07 | [Epoch AI Trends](https://epoch.ai/trends) | 2026-11-05 갱신 표시 | B, 동적 추세 추정 | 월간 | 동적 페이지; 갱신 2026-11-05 | 2026-12-08 (초기 수집 기록) | 2026-12-08 | 2027-01-08 |
+| S08 | [Epoch AI: How much does it cost to train frontier AI models?](https://epoch.ai/publications/how-much-does-it-cost-to-train-frontier-ai-models) | 2024 | B, 훈련비·개발비 추정 | 새 연구 | 2024 (월·일 미확인) | 2026-12-08 (초기 수집 기록) | 2026-12-08 | 2027-01-08 |
+| S09 | [METR Q4 2026 capability update](https://metr.substack.com/p/2026-11-20-q4-2026-capability-update) | 2026-11-20 | A, 연구팀 측정; 불확실성 있음 | 새 평가 | 2026-11-20 | 2026-12-08 (초기 수집 기록) | 2026-12-08 | 2026-12-15 |
+| S10 | [OECD Economic Outlook: Adopting AI](https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html) | 2026-12 | B, 성능보정 비용 분석 | 반기 | 2026-12 (일자 미확인) | 2026-12-08 (초기 수집 기록) | 2026-12-08 | 2027-01-08 (신규판 확인) |
+| S11 | [DRAMeXchange](https://www.dramexchange.com/) | 2026-12-07 | B, 시장 참고 현물가 | 거래일 | 동적 페이지; 미확인 | 2026-12-08 (초기 수집 기록) | 2026-12-08 | 2026-12-09 |
+| S12 | [TrendForce NAND Flash Price Trends](https://www.trendforce.com/price/flash/flash_contract) | 2026-11-30 | B, 현물·고정가(일부 유료) | 주간/월간 | 동적 페이지; 미확인 | 2026-12-08 (초기 수집 기록) | 2026-12-08 | 2026-12-15 |
+| S13 | [TrendForce: Cuts to Chinese CSP Demand](https://www.trendforce.com/presscenter/news/20261125-13321.html) | 2026-11-25 | B, 2027 전망 | 새 보고서 | 2026-11-25 | 2026-12-08 (초기 수집 기록) | 2026-12-08 | 2026-12-15 |
+| S14 | [TrendForce: Memory Share of CSP CapEx](https://www.trendforce.com/presscenter/news/20260825-13198.html) | 2026-08-25 | B, 업계 합산 전망 | 분기 | 2026-08-25 | 2026-12-08 (초기 수집 기록) | 2026-12-08 | 2027-01-08 |
+| S15 | [Sandisk/SK hynix: First HBF OCP Specification](https://www.sandisk.com/company/newsroom/press-releases/2026/2026-08-03-Sandisk-and-sk-hynix-advance-global-standardization-of-hbf) | 2026-08-03 | A, 표준화 발표; 양산 검증 아님 | 새 발표 | 2026-08-03 | 2026-12-08 (초기 수집 기록) | 2026-12-08 | 2026-12-15 |
+| S16 | [서울경제: November DRAM/NAND contract prices](https://dcb0ucee30q2g.cloudfront.net/market/2026/11/30/dram-price-growth-slows-to-18-percent-in-november-as-nand) | 2026-11-30 | C, DRAMeXchange 인용 보도 | 월간 | 2026-11-30 | 2026-12-08 (초기 수집 기록) | 2026-12-08 | 2026-12-31 |
+| S17 | [Amazon 2026 Q3 10-Q (SEC)](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm) | 2026-09-30 종료 분기 | A, 공시·가이던스 | 분기 | 공시일 미확인 (분기 종료 2026-09-30) | 2026-12-08 (초기 수집 기록) | 2026-12-08 | 2027-01-08 (실적 일정 확인) |
+| S18 | [Alphabet 2026 Q3 Earnings Call](https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx) | 2026-10 | A, 회사 실적콜·경영진 설명 | 분기 | 2026-10 (일자 미확인) | 2026-12-08 (초기 수집 기록) | 2026-12-08 | 2027-01-08 (실적 일정 확인) |
+| S19 | [Ramp AI Index](https://ramp.com/data/ai-index) | 2026-10 월간 / 2026-11-27 주간 | A, 자체 결제·관측 사용량 데이터; 표본 편향 | 주간/월간 | 동적 페이지; 미확인 | 2026-12-08 (초기 수집 기록) | 2026-12-08 | 2026-12-15 |
+| S20 | [November 2026 Ramp AI Index](https://ramp.com/data/ai-index-nov-2026) | 2026-11 발표 | A, 자체 데이터 분석 및 해석 | 월간 | 2026-11 (일자 미확인) | 2026-12-08 (초기 수집 기록) | 2026-12-08 | 2026-12-31 |
+| S21 | [Ramp Winter 2026 Business Spending Report](https://ramp.com/reports/2026-winter-business-spending-report) | 2026년 겨울판 | A, 자체 거래 데이터 보고서 | 신규 보고서 | 2026 겨울판 (발행일 미확인) | 2026-12-08 (초기 수집 기록) | 2026-12-08 | 2027-01-08 |
 
 ## 9. 유지관리 규칙
 
@@ -189,9 +188,14 @@ Amazon 2026 Q3 SEC 공시 [S17]: 2026 현금 CapEx 약 $220B 전망. Alphabet 20
 5. 상반되는 근거도 반드시 보존한다. 특히 최신 모델 총개발비 증가와 최고 성능 모델 지출 비중 증가를 누락하지 않는다.
 6. 공개 저장소에는 개인정보·계좌·개인 투자금·미공개 자료를 기록하지 않는다.
 7. 향후 다른 연구에서 이 파일을 기준 문서로 인용하되 현재 날짜의 최신 가격/공시는 재확인한다.
+8. **날짜 기록 필수:** 모든 갱신에는 YYYY-MM-DD(KST) 문서 반영일, 원문 확인일, 원문 발행/수정일, 데이터 관측 기준일 또는 기간, 다음 점검 예정일을 명시한다. 관측 시각이 있으면 시간대까지 보존한다. 확인 불가능한 날짜는 미확인(확인 가능한 연·월·분기 병기)으로 표시하고 추정 일자를 사실처럼 채우지 않는다. 형식 수정만 한 경우 원문 확인일은 변경하지 않는다.
+9. 모든 신규 또는 변경된 수치에는 출처 ID와 관측 기준일을 붙인다. 같은 날 여러 변경이 있으면 별도 로그 행을 남기며, 실제 확인 시간이 확보되면 KST 시각까지 추가한다. 변경 없음·접근 실패도 점검 기록에 남기되 최종 성공 확인일은 임의로 갱신하지 않는다.
+10. 다음 점검 예정일이 지나면 실제 점검 결과에 따라 새 날짜를 설정한다. 예정일은 자동화 실행이나 원문 발표일의 확정을 뜻하지 않는다.
 
 ### 변경 기록
 
 - 2026-12-08: 초기 가설, 토큰/지출 스냅샷, 학습 효율 및 반례, 메모리·클라우드 관련 지표, 18개 출처 레지스트리 작성.
 
 - 2026-12-08: Ramp AI Index 및 기업 결제 보고서 3개 출처(S19–S21), 최신 지표 및 반증 조건 추가.
+
+- 2026-12-08 (KST): S01–S21 전체의 날짜 관리 필드 및 다음 점검 예정일 추가. 기존 수집 날짜를 이관했으며 원문 재검증이나 수치 수정은 하지 않음.
