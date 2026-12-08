@@ -1,0 +1,16 @@
+---
+name: check-log
+description: "append-only 원문 점검 결과 및 문서 갱신 이력"
+metadata:
+  updated: 2026-12-08
+  timezone: Asia/Seoul
+---
+
+| 점검일 KST | ID | 결과 | 데이터/공개 기준 | 다음 점검 |
+|---|---|---|---|---|
+| 2026-12-08 | S01–S21 | MIGRATED | README 초기 자료 이관; 원문 재검증 아님 | [[release-calendar]] |
+| 2026-12-08 | S19/S20 | VERIFIED | 월간 2026-10, 주간 2026-11-27, 보고서 발행 2026-11-11 | 2026-12-09 |
+| 2026-12-08 | S22/S23 | VERIFIED | FRED/ALFRED 2026~2027 일정, 2026-11-11 10:36 CST 갱신 | 2026-12-09 |
+| 2026-12-08 | S24 | VERIFIED | 실적콜 일정 공지 2026-11-19 | 2026-12-18 |
+
+추가 점검은 새 행에 기록. NO_CHANGE, FAILED, UPDATED, SCHEDULE_CHANGED, VERIFIED 상태 사용. 확인 실패 시 이전 성공 확인일 유지.
