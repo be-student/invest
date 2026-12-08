@@ -16,3 +16,5 @@ metadata:
 추가 점검은 새 행에 기록. NO_CHANGE, FAILED, UPDATED, SCHEDULE_CHANGED, VERIFIED 상태 사용. 확인 실패 시 이전 성공 확인일 유지.
 
 | 2026-12-08 | SEC 13F | PARTIAL | 16개 운용사 21개 SEC 공시 인덱스 확인, 원본 XML 다운로드 실패; 직접 링크 및 수동 스크립트 등록 | 2027-02-01, 원본은 수동 재시도 |
+
+| 2026-12-08 | SEC 13F 대체 출처 | PARTIAL | Duquesne 전체 65행, 다른 15곳 110개 선택 행, 합계 검증 및 CSV 저장. SEC XML/일괄 다운로드 미확보 | 수동 원문 재확인 |

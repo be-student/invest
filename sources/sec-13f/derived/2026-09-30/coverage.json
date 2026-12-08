@@ -1,0 +1,202 @@
+{
+  "report_date": "2026-09-30",
+  "checked_kst": "2026-12-08",
+  "updated_kst": "2026-12-08",
+  "managers": [
+    {
+      "manager": "duquesne",
+      "report_date": "2026-09-30",
+      "filing_date": "2026-11-16",
+      "accession": "0001536411-26-000011",
+      "scope": "all 65 normalized rows (not original XML)",
+      "saved_rows": 65,
+      "source": "https://pier20.com/13f/managers/duquesne",
+      "checked_kst": "2026-12-08",
+      "unit_note": "PIER20 normalized original USD thousands to USD; row total exceeds cover by USD 1000"
+    },
+    {
+      "manager": "appaloosa",
+      "report_date": "2026-09-30",
+      "filing_date": "2026-11-16",
+      "accession": "0001656456-26-000004",
+      "scope": "selected visible share positions only",
+      "saved_rows": 7,
+      "source": "https://the13f.com/filings/0001656456/2026-09-30/",
+      "checked_kst": "2026-12-08",
+      "value_note": "source displays rounded B/M USD; preserve display precision"
+    },
+    {
+      "manager": "pershing-square",
+      "report_date": "2026-09-30",
+      "filing_date": "2026-11-16",
+      "accession": "0001172661-26-005427",
+      "scope": "selected visible share positions only",
+      "saved_rows": 3,
+      "source": "https://the13f.com/filings/0002026053/2026-09-30/",
+      "checked_kst": "2026-12-08",
+      "value_note": "source displays rounded B/M USD; preserve display precision"
+    },
+    {
+      "manager": "berkshire",
+      "report_date": "2026-09-30",
+      "filing_date": "2026-11-16",
+      "accession": "0001193125-26-463399",
+      "scope": "selected visible share positions only",
+      "saved_rows": 7,
+      "source": "https://the13f.com/filings/0001067983/2026-09-30/",
+      "checked_kst": "2026-12-08",
+      "value_note": "source displays rounded B/M USD; preserve display precision"
+    },
+    {
+      "manager": "soros",
+      "report_date": "2026-09-30",
+      "filing_date": "2026-11-13",
+      "accession": "0000902664-26-004530",
+      "scope": "selected visible share positions only",
+      "saved_rows": 8,
+      "source": "https://the13f.com/filings/0001029160/2026-09-30/",
+      "checked_kst": "2026-12-08",
+      "value_note": "source displays rounded B/M USD; preserve display precision"
+    },
+    {
+      "manager": "tudor",
+      "report_date": "2026-09-30",
+      "filing_date": "2026-11-16",
+      "accession": "0000902664-26-004567",
+      "scope": "selected visible share positions only",
+      "saved_rows": 5,
+      "source": "https://the13f.com/filings/0000923093/2026-09-30/",
+      "checked_kst": "2026-12-08",
+      "value_note": "source displays rounded B/M USD; preserve display precision"
+    },
+    {
+      "manager": "coatue",
+      "report_date": "2026-09-30",
+      "filing_date": "2026-11-16",
+      "accession": "0000919574-26-007862",
+      "scope": "selected visible share positions only",
+      "saved_rows": 17,
+      "source": "https://the13f.com/filings/0001135730/2026-09-30/",
+      "checked_kst": "2026-12-08",
+      "value_note": "source displays rounded B/M USD; preserve display precision"
+    },
+    {
+      "manager": "tiger-global",
+      "report_date": "2026-09-30",
+      "filing_date": "2026-11-16",
+      "accession": "0000919574-26-008062",
+      "scope": "selected visible share positions only",
+      "saved_rows": 12,
+      "source": "https://the13f.com/filings/0001167483/2026-09-30/",
+      "checked_kst": "2026-12-08",
+      "value_note": "source displays rounded B/M USD; preserve display precision"
+    },
+    {
+      "manager": "lone-pine",
+      "report_date": "2026-09-30",
+      "filing_date": "2026-11-16",
+      "accession": "0000919574-26-008115",
+      "scope": "selected visible share positions only",
+      "saved_rows": 11,
+      "source": "https://the13f.com/filings/0001061165/2026-09-30/",
+      "checked_kst": "2026-12-08",
+      "value_note": "source displays rounded B/M USD; preserve display precision"
+    },
+    {
+      "manager": "third-point",
+      "report_date": "2026-09-30",
+      "filing_date": "2026-11-16",
+      "accession": "0001040273-26-000004",
+      "scope": "selected visible share positions only",
+      "saved_rows": 7,
+      "source": "https://the13f.com/filings/0001040273/2026-09-30/",
+      "checked_kst": "2026-12-08",
+      "value_note": "source displays rounded B/M USD; preserve display precision"
+    },
+    {
+      "manager": "viking",
+      "report_date": "2026-09-30",
+      "filing_date": "2026-11-16",
+      "accession": "0001103804-26-000010",
+      "scope": "selected visible share positions only",
+      "saved_rows": 5,
+      "source": "https://gulfstream.one/intelligence/13f/managers/viking-global-investors/",
+      "checked_kst": "2026-12-08",
+      "value_note": "displayed integer USD"
+    },
+    {
+      "manager": "baupost",
+      "report_date": "2026-09-30",
+      "filing_date": "2026-11-13",
+      "accession": "0001061768-26-000015",
+      "scope": "selected visible share positions only",
+      "saved_rows": 4,
+      "source": "https://the13f.com/filings/0001061768/2026-09-30/",
+      "checked_kst": "2026-12-08",
+      "value_note": "source displays rounded B/M USD; preserve display precision"
+    },
+    {
+      "manager": "bridgewater",
+      "report_date": "2026-09-30",
+      "filing_date": "2026-11-16",
+      "accession": "0001350694-26-000004",
+      "scope": "selected visible share positions only",
+      "saved_rows": 7,
+      "source": "https://the13f.com/filings/0001350694/2026-09-30/",
+      "checked_kst": "2026-12-08",
+      "value_note": "source displays rounded B/M USD; preserve display precision"
+    },
+    {
+      "manager": "point72",
+      "report_date": "2026-09-30",
+      "filing_date": "2026-11-16",
+      "accession": "0000919574-26-008126",
+      "scope": "selected visible share positions only",
+      "saved_rows": 6,
+      "source": "https://the13f.com/filings/0001603466/2026-09-30/",
+      "checked_kst": "2026-12-08",
+      "value_note": "source displays rounded B/M USD; preserve display precision"
+    },
+    {
+      "manager": "elliott",
+      "report_date": "2026-09-30",
+      "filing_date": "2026-11-16",
+      "accession": "0001013594-26-001204",
+      "scope": "selected visible share positions only",
+      "saved_rows": 6,
+      "source": "https://the13f.com/filings/0001791786/2026-09-30/",
+      "checked_kst": "2026-12-08",
+      "value_note": "source displays rounded B/M USD; preserve display precision"
+    },
+    {
+      "manager": "sachem-head",
+      "report_date": "2026-09-30",
+      "filing_date": "2026-11-13",
+      "accession": "0000902664-26-004536",
+      "scope": "selected visible share positions only",
+      "saved_rows": 5,
+      "source": "https://the13f.com/filings/0001582090/2026-09-30/",
+      "checked_kst": "2026-12-08",
+      "value_note": "source displays rounded B/M USD; preserve display precision"
+    }
+  ],
+  "raw_xml_downloaded": false,
+  "duquesne_validation": {
+    "rows": 65,
+    "non_option_rows": 60,
+    "call_rows": 5,
+    "normalized_row_total_usd": 4470867000,
+    "cover_total_usd": 4470866000,
+    "delta_usd": 1000,
+    "non_option_total_usd": 4148873000,
+    "call_underlying_value_usd": 321994000
+  },
+  "warnings": [
+    "All CSV rows transcribed from third-party normalized public SEC facts; not original SEC XML bytes.",
+    "Missing rows in peers are unknown, not zero holdings.",
+    "Option reported underlying values are not premiums.",
+    "PIER20 flags legacy units; its action labels may differ from other sources (e.g. YPF). Preserve source label, do not infer trade without prior filing.",
+    "Coatue aggregator filing date Nov 13 differs from stored SEC index filing date Nov 16 (accepted late Friday); keep both until independently rechecked.",
+    "SKHY is reported by alternative source as ADS; verify class against SEC before using as confirmed Korean issuer exposure."
+  ]
+}

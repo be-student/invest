@@ -1,0 +1,13 @@
+report_date,comparison_date,checked_kst,ticker,position_type,current_shares,change_pct_rounded,action,source_url
+"2026-09-30","2026-06-30","2026-12-08","AMZN","SH","772600","42.6","added","https://tradytics.com/funds/duquesne-family-office"
+"2026-09-30","2026-06-30","2026-12-08","STX","SH","341790","180.2","added","https://tradytics.com/funds/duquesne-family-office"
+"2026-09-30","2026-06-30","2026-12-08","U","SH","3956385","435.5","added","https://tradytics.com/funds/duquesne-family-office"
+"2026-09-30","2026-06-30","2026-12-08","TSM","SH","32700","-94.5","trimmed","https://tradytics.com/funds/duquesne-family-office"
+"2026-09-30","2026-06-30","2026-12-08","STM","SH","1615380","-47.9","trimmed","https://whalepapers.com/investor/0001536411/Q3-2026/"
+"2026-09-30","2026-06-30","2026-12-08","GOOGL","SH","0","-100","exited","https://tradytics.com/funds/duquesne-family-office"
+"2026-09-30","2026-06-30","2026-12-08","SNDK","SH","0","-100","exited","https://tradytics.com/funds/duquesne-family-office"
+"2026-09-30","2026-06-30","2026-12-08","AMD","SH","0","-100","exited","https://tradytics.com/funds/duquesne-family-office"
+"2026-09-30","2026-06-30","2026-12-08","LRCX","SH","0","-100","exited","https://tradytics.com/funds/duquesne-family-office"
+"2026-09-30","2026-06-30","2026-12-08","RMBS","SH","0","-100","exited","https://tradytics.com/funds/duquesne-family-office"
+"2026-09-30","2026-06-30","2026-12-08","ARM","SH","0","-100","exited","https://whalepapers.com/investor/0001536411/Q3-2026/"
+"2026-09-30","2026-06-30","2026-12-08","NVTS","SH","0","-100","exited","https://whalepapers.com/investor/0001536411/Q3-2026/"

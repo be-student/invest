@@ -62,3 +62,7 @@ Pershing Square Capital Management의 13F-NT는 다른 보고 주체를 안내�
 | 2027-12-31 | 2028-02-14 |
 
 [SEC Form 13F FAQ, Q25 (2026-03-06 업데이트)](https://www.sec.gov/rules-regulations/staff-guidance/frequently-asked-questions-about-form-13f), [SEC 13F bulk data sets](https://www.sec.gov/data-research/sec-markets-data/form-13f-data-sets). Bulk data는 분석 보조, 원문이 우선. 다음 내부 점검일 2027-02-01 KST (수동, 마감일 아님). 2026-12-08 현재 원본 다운로드 재시도는 사용자 실행 시 수행; 자동화 없음.
+
+## 2026-12-08 — 대체 출처 보유 데이터 확보
+
+[드러켄밀러 전체 65행 CSV](../sources/sec-13f/derived/2026-09-30/duquesne-holdings.csv) · [주요 분기별 증감](../sources/sec-13f/derived/2026-09-30/duquesne-selected-changes.csv) · [다른 15개 운용사 110개 주요 보유행 CSV](../sources/sec-13f/derived/2026-09-30/peer-selected-holdings.csv) · [수집 범위 및 단위 검증](../sources/sec-13f/derived/2026-09-30/coverage.json). PIER20의 전체 정규화 테이블을 수집했고 행 수 및 평가액 합계를 검증했다. 전체 $4,470,867,000, 주식 등 비옵션 $4,148,873,000, 콜옵션 기초자산 평가액 $321,994,000. 커버 총계와 $1,000 차이는 출처의 원본 반올림 경고와 일치. 타 운용사는 선택 보유분이며 전체가 아니다. SEC XML 원문 파일은 아직 미확보. [원본 링크](../sources/sec-13f/manifest.json) 유지. 다음 원문 재시도는 수동. 확인일·문서 반영일 2026-12-08 KST.
