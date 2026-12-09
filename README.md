@@ -203,3 +203,7 @@ Amazon 2026 Q3 SEC 공시 [S17]: 2026 현금 CapEx 약 $220B 전망. Alphabet 20
 ## 투자 운용사 13F (2026-12-08 KST)
 
 [SEC 원문 인덱스 및 추적 방법](wiki/investor-13f.md) · [원문 매니페스트](sources/sec-13f/manifest.json). 16개 운용사 21개 공시, 원본 다운로드는 미완료. 자동화 없음.
+
+## 2026-12-09 후속 연구
+
+[AI 가속화와 메모리·클라우드 기업가치](wiki/ai-semiconductor-valuation-2026-12-09.md) — 가격 전망 수정, 2027~2030 시나리오, 정상화 이익·DCF 및 반증 기준. 기존 12월 8일 원문 기록은 보존.
