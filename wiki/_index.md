@@ -12,3 +12,5 @@
 [[check-log]] — 원문 점검 및 갱신 이력
 
 [[investor-13f]] — 유명 투자 운용사 SEC 13F 원문 및 공시 일정
+
+[[hbm-price-volume-and-cxmt-2026-12-09]] — HBM raw 단가·웨이퍼·양품 생산량·실적 민감도

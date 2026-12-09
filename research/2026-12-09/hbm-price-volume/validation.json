@@ -1,0 +1,20 @@
+{
+  "raw_rows": 102,
+  "price_rows": 12,
+  "source_count": 20,
+  "monthly_rows": 36,
+  "stack_scenarios": 6,
+  "sensitivity_rows": 48,
+  "checks": [
+    "all raw rows contain source URL and date or explicitly unknown date",
+    "prices original units retained; normalized USD/GB and USD/stack only with stated stack size",
+    "actual starts unknown left blank",
+    "no broker forecast used in new calculations"
+  ],
+  "limitations": [
+    "secondary price prints not independently confirmed for all originals",
+    "06.ai source direct open failed, low-confidence only",
+    "no real monthly shipments, contract prices or yields by company",
+    "scenario model not forecast"
+  ]
+}

@@ -1,0 +1,7 @@
+sale_year,scenario,lagged_nameplate_wafers,utilization,gross_dies_per_wafer,known_good_die_yield,stack_assembly_yield,dies_per_stack,GB_per_die,good_stacks,good_GB,notes
+"2027","low","397500","0.7","450","0.4","0.4","8","2","2504250","40068000","illustrative only; neither die nor stack yield independently measured; not all HBM3E; no customer qualification discount"
+"2027","middle","397500","0.85","550","0.65","0.5","8","3","7549395","181185469","illustrative only; neither die nor stack yield independently measured; not all HBM3E; no customer qualification discount"
+"2027","high","397500","0.95","650","0.8","0.7","8","3","17181938","412366500","illustrative only; neither die nor stack yield independently measured; not all HBM3E; no customer qualification discount"
+"2028","low","744167","0.7","450","0.4","0.4","8","2","4688250","75012000","illustrative only; neither die nor stack yield independently measured; not all HBM3E; no customer qualification discount"
+"2028","middle","744167","0.85","550","0.65","0.5","8","3","14133353","339200469","illustrative only; neither die nor stack yield independently measured; not all HBM3E; no customer qualification discount"
+"2028","high","744167","0.95","650","0.8","0.7","8","3","32166604","771998500","illustrative only; neither die nor stack yield independently measured; not all HBM3E; no customer qualification discount"

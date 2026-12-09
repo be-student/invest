@@ -1,0 +1,9 @@
+---
+name: hbm-price-volume-and-cxmt-2026-12-09
+description: "HBM 세대별 가격·성능·웨이퍼·양품 출하량과 실적 민감도"
+metadata:
+  updated: 2026-12-09
+---
+
+# HBM 단가와 양품 수량
+[연구 원문 및 CSV](../research/2026-12-09/hbm-price-volume/README.md). 102개 수치, 12개 가격 관측, 20개 출처. 증권사 전망 제외. 계약단가·현물호가·협상 제시가 분리. CXMT 2025/26/27/28 말 5k/30k/55k/100k HBM WPM (SemiAnalysis/Epoch, 동일 계열 추정), 웨이퍼→HBM 판매 5개월 가정. 실제 월별 투입량·양품은 미공개. 2027 HBM 혼합 ASP +121%는 믹스 포함. 실제 단가 하락 10%에 기존 고정 수량 모형 삼성 OP -12.4조, SK -17.86조. 기존 모형은 글로벌 양품 공급 및 가격과 재대조 필요. 다음 수동 확인 2026-12-18. [[memory-and-cloud]] [[investment-thesis]]

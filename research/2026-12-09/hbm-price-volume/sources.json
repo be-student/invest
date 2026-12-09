@@ -1,0 +1,182 @@
+{
+  "TF1": {
+    "url": "https://www.trendforce.com/presscenter/news/20260602-13074.html",
+    "published": "2026-06-02",
+    "type": "industry forecast",
+    "access": "public press release",
+    "checked_kst": "2026-12-09",
+    "archived_kst": "2026-12-09",
+    "next_review": "2026-12-18 or new HBM contract/wafer announcement"
+  },
+  "TF2": {
+    "url": "https://www.trendforce.com/presscenter/news/20260929-13255.html",
+    "published": "2026-09-29",
+    "type": "industry forecast",
+    "access": "public press release",
+    "checked_kst": "2026-12-09",
+    "archived_kst": "2026-12-09",
+    "next_review": "2026-12-18 or new HBM contract/wafer announcement"
+  },
+  "TF3": {
+    "url": "https://www.trendforce.com/research/download/RP261016CK3",
+    "published": "2026-10-16",
+    "type": "industry forecast",
+    "access": "public abstract; paid detailed tables not obtained",
+    "checked_kst": "2026-12-09",
+    "archived_kst": "2026-12-09",
+    "next_review": "2026-12-18 or new HBM contract/wafer announcement"
+  },
+  "TF4": {
+    "url": "https://www.trendforce.com/research/download/RP261119XH3",
+    "published": "2026-11-19",
+    "type": "industry forecast",
+    "access": "public abstract; paid detailed tables not obtained",
+    "checked_kst": "2026-12-09",
+    "archived_kst": "2026-12-09",
+    "next_review": "2026-12-18 or new HBM contract/wafer announcement"
+  },
+  "TF5": {
+    "url": "https://www.trendforce.com/research/download/RP261202QY3",
+    "published": "2026-12-02",
+    "type": "industry forecast",
+    "access": "public abstract; paid detailed tables not obtained",
+    "checked_kst": "2026-12-09",
+    "archived_kst": "2026-12-09",
+    "next_review": "2026-12-18 or new HBM contract/wafer announcement"
+  },
+  "TF6": {
+    "url": "https://www.trendforce.com/research/download/RP261105SQ3",
+    "published": "2026-11-05",
+    "type": "industry forecast",
+    "access": "public abstract; paid detailed tables not obtained",
+    "checked_kst": "2026-12-09",
+    "archived_kst": "2026-12-09",
+    "next_review": "2026-12-18 or new HBM contract/wafer announcement"
+  },
+  "TF7": {
+    "url": "https://www.trendforce.com/news/2026/09/01/news-hbm3e-spot-prices-said-to-be-4-5x-lta-levels-with-samsung-reportedly-locking-70-of-memory-capacity-through-2031/",
+    "published": "2026-09-01",
+    "type": "press relay",
+    "access": "cites Korean press; not surveyed spot series",
+    "checked_kst": "2026-12-09",
+    "archived_kst": "2026-12-09",
+    "next_review": "2026-12-18 or new HBM contract/wafer announcement"
+  },
+  "SAM": {
+    "url": "https://news.samsung.com/global/samsung-ships-industry-first-commercial-hbm4-with-ultimate-performance-for-ai-computing",
+    "published": "2026-02-12",
+    "type": "issuer announcement",
+    "access": "commercial shipping and vendor specs, roadmap conditional",
+    "checked_kst": "2026-12-09",
+    "archived_kst": "2026-12-09",
+    "next_review": "2026-12-18 or new HBM contract/wafer announcement"
+  },
+  "SK": {
+    "url": "https://news.skhynix.com/en/sk-hynix-ships-samples-of-12-layer-next-gen-hbm4e-2/",
+    "published": "2026-06-18",
+    "type": "issuer announcement",
+    "access": "sample, not mass production",
+    "checked_kst": "2026-12-09",
+    "archived_kst": "2026-12-09",
+    "next_review": "2026-12-18 or new HBM contract/wafer announcement"
+  },
+  "SKQ": {
+    "url": "https://news.skhynix.com/en/q3-2026-business-results/",
+    "published": "2026-10-28",
+    "type": "issuer announcement",
+    "access": "Q3 preliminary actual and forward statements",
+    "checked_kst": "2026-12-09",
+    "archived_kst": "2026-12-09",
+    "next_review": "2026-12-18 or new HBM contract/wafer announcement"
+  },
+  "MU": {
+    "url": "https://investors.micron.com/news/press-release/2026/Micron-in-High-Volume-Production-of-HBM4-Designed-for-NVIDIA-Vera-Rubin-PCIe-Gen6-SSD-and-SOCAMM2-03-16-2026/default.aspx",
+    "published": "2026-03-16",
+    "type": "issuer announcement",
+    "access": "commercial shipment and samples",
+    "checked_kst": "2026-12-09",
+    "archived_kst": "2026-12-09",
+    "next_review": "2026-12-18 or new HBM contract/wafer announcement"
+  },
+  "SI": {
+    "url": "https://blogs.sw.siemens.com/semiconductor-packaging/2026/04/24/hbm3e-hbm4-ic-design-guide/",
+    "published": "2026-04-24",
+    "type": "engineering supplier",
+    "access": "vendor design guide, not CXMT measurements",
+    "checked_kst": "2026-12-09",
+    "archived_kst": "2026-12-09",
+    "next_review": "2026-12-18 or new HBM contract/wafer announcement"
+  },
+  "REU": {
+    "url": "https://uk.marketscreener.com/news/china-s-cxmt-to-start-advanced-ai-memory-production-despite-poor-yields-sources-say-ce785cd2d98cf321",
+    "published": "2026-10-28",
+    "type": "reported anonymous sources",
+    "access": "CXMT did not respond; SK declined comment",
+    "checked_kst": "2026-12-09",
+    "archived_kst": "2026-12-09",
+    "next_review": "2026-12-18 or new HBM contract/wafer announcement"
+  },
+  "SA": {
+    "url": "https://newsletter.semianalysis.com/p/chinas-cxmt-is-set-to-challenge-dram",
+    "published": "2026-06-23",
+    "type": "independent industry estimate",
+    "access": "public excerpt/search; paid full tables not obtained",
+    "checked_kst": "2026-12-09",
+    "archived_kst": "2026-12-09",
+    "next_review": "2026-12-18 or new HBM contract/wafer announcement"
+  },
+  "EP": {
+    "url": "https://epoch.ai/publications/huaweis-roadmap-to-2031",
+    "published": "2026-09 (day unverified)",
+    "type": "independent model",
+    "access": "uses SemiAnalysis wafer estimates; not independent wafer measurement",
+    "checked_kst": "2026-12-09",
+    "archived_kst": "2026-12-09",
+    "next_review": "2026-12-18 or new HBM contract/wafer announcement"
+  },
+  "CTS": {
+    "url": "https://techstatecraft.org/compute/",
+    "published": "2026-12-04",
+    "type": "independent model",
+    "access": "uses Epoch/SemiAnalysis; source family overlaps; HTML appendix",
+    "checked_kst": "2026-12-09",
+    "archived_kst": "2026-12-09",
+    "next_review": "2026-12-18 or new HBM contract/wafer announcement"
+  },
+  "MK": {
+    "url": "https://m.mk.co.kr/news/business/12167435",
+    "published": "2026-10-02",
+    "type": "reported negotiation",
+    "access": "anonymous industry sources, not closed price",
+    "checked_kst": "2026-12-09",
+    "archived_kst": "2026-12-09",
+    "next_review": "2026-12-18 or new HBM contract/wafer announcement"
+  },
+  "VLSI": {
+    "url": "https://market.vlsi.kr/ko/markets/memory/hbm/",
+    "published": "2026-11-10",
+    "type": "secondary compilation",
+    "access": "original individual prices not all independently verified; preserve as leads",
+    "checked_kst": "2026-12-09",
+    "archived_kst": "2026-12-09",
+    "next_review": "2026-12-18 or new HBM contract/wafer announcement"
+  },
+  "SIX": {
+    "url": "https://06.ai/packs/ai-memory-balance/",
+    "published": "2026-11 (day unverified)",
+    "type": "secondary independent model (low confidence)",
+    "access": "indexed search excerpt only, direct open failed; exclude from core evidence, use only cross-check scenario",
+    "checked_kst": "2026-12-09",
+    "archived_kst": "2026-12-09",
+    "next_review": "2026-12-18 or new HBM contract/wafer announcement"
+  },
+  "OLD": {
+    "url": "https://github.com/be-student/invest/blob/b60899a6645f37200ad6e89323b2e81c71055e3e/research/2026-12-09/memory-financials.md",
+    "published": "2026-12-09",
+    "type": "previous internal scenario",
+    "access": "not actual financial or product data",
+    "checked_kst": "2026-12-09",
+    "archived_kst": "2026-12-09",
+    "next_review": "2026-12-18 or new HBM contract/wafer announcement"
+  }
+}
