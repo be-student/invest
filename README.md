@@ -209,3 +209,7 @@ Amazon 2026 Q3 SEC 공시 [S17]: 2026 현금 CapEx 약 $220B 전망. Alphabet 20
 [AI 가속화와 메모리·클라우드 기업가치](wiki/ai-semiconductor-valuation-2026-12-09.md) — 가격 전망 수정, 2027~2030 시나리오, 정상화 이익·DCF 및 반증 기준. 기존 12월 8일 원문 기록은 보존.
 
 [2026-12-09 전체 보고서 및 주제별 데이터·출처 아카이브](research/2026-12-09/README.md)
+
+## Dot 연구 재개 (2026-12-09 KST)
+
+[DOT-START.md](DOT-START.md)에서 최신 검증 일정, 연구 가설, 원자료, 모델, 갱신 규칙을 한 번에 찾을 수 있다. [발표/점검 큐 JSON](tracking/semiconductor-research-queue.json). 자동화 추가 없음.

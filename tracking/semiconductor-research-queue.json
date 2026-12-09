@@ -1,0 +1,948 @@
+{
+  "schema_version": 1,
+  "updated_kst": "2026-12-09",
+  "timezone": "Asia/Seoul",
+  "purpose": "Dot/manual research continuation; no new automation or calendar events",
+  "rules": [
+    "CONFIRMED is publicly announced schedule, not released; verify actual publication before marking complete",
+    "ESTIMATED_WINDOW and targets are not confirmed release dates",
+    "source_last_checked_kst null/empty means prior research or assumption, not fresh verification",
+    "preserve original data vintage; record source date, observation date, check date, update date, next check",
+    "free public sources first; no brokerage forecasts or target prices; no personal positions or trade execution"
+  ],
+  "events": [
+    {
+      "id": "B01",
+      "event": "Broadcom FY26 Q4 실적콜",
+      "status": "CONFIRMED",
+      "window_start": "2026-12-10",
+      "window_end": "2026-12-10",
+      "next_check_kst": "2026-12-10",
+      "priority": "P1",
+      "source_urls": [
+        "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+      ],
+      "verify": "AI ASIC 매출·수주·다음 분기 가이던스·고객 투자",
+      "notes": "2026-12-10 07:00 KST 콜; 발표는 그 전에 나올 수 있음; 공지 2026-11-09",
+      "source_last_checked_kst": "2026-12-09",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "B02",
+      "event": "삼성전자 Goldman Sachs Tech Tour",
+      "status": "CONFIRMED",
+      "window_start": "2026-12-10",
+      "window_end": "2026-12-10",
+      "next_check_kst": "2026-12-10",
+      "priority": "P1",
+      "source_urls": [
+        "https://www.samsung.com/global/ir/ir-events-presentations/events/"
+      ],
+      "verify": "공개 자료가 있는 경우 HBM/LTA/증설 신규 발언",
+      "notes": "행사일 확정, 공개 발언/자료 제공은 미확정",
+      "source_last_checked_kst": "2026-12-09",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "M01",
+      "event": "Micron FY27 Q1 실적콜",
+      "status": "CONFIRMED",
+      "window_start": "2026-12-18",
+      "window_end": "2026-12-18",
+      "next_check_kst": "2026-12-18",
+      "priority": "P0",
+      "source_urls": [
+        "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+      ],
+      "verify": "실제 매출·OP/GM·DRAM/NAND bit shipment/ASP, HBM4/4E 출하, 다음 분기 가이던스, LTA/선급금/가격밴드, CapEx",
+      "notes": "2026-12-17 14:30 MST=12-18 06:30 KST 콜; 공지 2026-11-19",
+      "source_last_checked_kst": "2026-12-09",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "T01",
+      "event": "12월 메모리 고정가격 및 Server DIMM",
+      "status": "ESTIMATED_WINDOW",
+      "window_start": "2026-12-28",
+      "window_end": "2027-01-04",
+      "next_check_kst": "2026-12-28",
+      "priority": "P0",
+      "source_urls": [
+        "https://www.trendforce.com/research/download/RP261130FX",
+        "https://www.dramexchange.com/",
+        "https://www.trendforce.com/research/ai-server-data-center"
+      ],
+      "verify": "PC DDR4와 고용량 서버 DDR5 구분, RDIMM 용량별 QoQ/MoM, NAND/기업 SSD, 현물-고정가 격차",
+      "notes": "월간 보고서; 직전 2026-11-30; 상세 유료표 미확보",
+      "source_last_checked_kst": "2026-12-09",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "H01",
+      "event": "12월 HBM Bulletin 및 2027~28 전망",
+      "status": "ESTIMATED_WINDOW",
+      "window_start": "2026-12-10",
+      "window_end": "2026-12-31",
+      "next_check_kst": "2026-12-10",
+      "priority": "P0",
+      "source_urls": [
+        "https://www.trendforce.com/research-tags/hbm?tab=reports",
+        "https://www.trendforce.com/research/download/RP261104XL"
+      ],
+      "verify": "동일 세대/높이 가격, 계약물량/가격밴드, HBM4/E mix, 공급과잉 전망 수정",
+      "notes": "11/19 bulletin, 12/2 market dynamics; 다음 발행일 미확정",
+      "source_last_checked_kst": "2026-12-09",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "K01",
+      "event": "한국 12월 반도체 수출",
+      "status": "ESTIMATED_WINDOW",
+      "window_start": "2027-01-01",
+      "window_end": "2027-01-05",
+      "next_check_kst": "2027-01-01",
+      "priority": "P1",
+      "source_urls": [
+        "https://www.customs.go.kr/"
+      ],
+      "verify": "수출액, 물량과 단가 분리 가능 여부, 달러/원 환율",
+      "notes": "월초 수출 발표 관행, 정확한 일정 미확정",
+      "source_last_checked_kst": "",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "S01",
+      "event": "삼성 2026 Q4 잠정실적",
+      "status": "ESTIMATED_WINDOW",
+      "window_start": "2027-01-05",
+      "window_end": "2027-01-12",
+      "next_check_kst": "2027-01-05",
+      "priority": "P0",
+      "source_urls": [
+        "https://www.samsung.com/global/ir/ir-events-presentations/events/",
+        "https://dart.fss.or.kr/"
+      ],
+      "verify": "연결 매출·영업이익, 직전분기 대비; 제품별 이익은 상세 콜 기다림",
+      "notes": "2026-01-08 직전년도 잠정실적; 2027 확정일 미발견",
+      "source_last_checked_kst": "2026-12-09",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "S02",
+      "event": "삼성 2026 Q4 상세실적",
+      "status": "ESTIMATED_WINDOW",
+      "window_start": "2027-01-25",
+      "window_end": "2027-02-05",
+      "next_check_kst": "2027-01-08",
+      "priority": "P0",
+      "source_urls": [
+        "https://www.samsung.com/global/ir/ir-events-presentations/events/",
+        "https://dart.fss.or.kr/"
+      ],
+      "verify": "DS 매출·OP, bit growth/ASP, HBM 매출 증가율, LTA 실제 커버리지/하한/예치금, 생산 전환·주주환원",
+      "notes": "2026-01-29 전년도 Q4 콜; 2027 일정 미확정",
+      "source_last_checked_kst": "2026-12-09",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "K02",
+      "event": "SK하이닉스 2026 Q4 상세실적",
+      "status": "ESTIMATED_WINDOW",
+      "window_start": "2027-01-25",
+      "window_end": "2027-02-05",
+      "next_check_kst": "2027-01-08",
+      "priority": "P0",
+      "source_urls": [
+        "https://news.skhynix.com/en/",
+        "https://dart.fss.or.kr/"
+      ],
+      "verify": "실제 OP/매출, DRAM/NAND 출하·ASP, HBM4 대 HBM3E, LTA 2027/28 커버리지, 계약 변경·CapEx",
+      "notes": "2026-01-28 전년도 연간 실적; 2027 일정 미확정",
+      "source_last_checked_kst": "2026-12-09",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "C01",
+      "event": "Alphabet 2026 Q4/FY",
+      "status": "ESTIMATED_WINDOW",
+      "window_start": "2027-01-25",
+      "window_end": "2027-02-12",
+      "next_check_kst": "2027-01-08",
+      "priority": "P0",
+      "source_urls": [
+        "https://abc.xyz/investor/"
+      ],
+      "verify": "CapEx/구매약정/FCF, GCP 매출·OP·백로그, 장부자본/ROE/PBR, TPU 물량",
+      "notes": "2026-02-04 전년도 실적; 최신 IR에서 다음 일정 미확인",
+      "source_last_checked_kst": "2026-12-09",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "C02",
+      "event": "Amazon 2026 Q4/FY",
+      "status": "ESTIMATED_WINDOW",
+      "window_start": "2027-01-25",
+      "window_end": "2027-02-12",
+      "next_check_kst": "2027-01-08",
+      "priority": "P0",
+      "source_urls": [
+        "https://ir.aboutamazon.com/"
+      ],
+      "verify": "AWS 매출·OP, CapEx/FCF, 구매량/조달원가, Trainium, 장부자본/ROE/PBR",
+      "notes": "정확일 미확정",
+      "source_last_checked_kst": "",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "P01",
+      "event": "TSMC 2026 Q4",
+      "status": "ESTIMATED_WINDOW",
+      "window_start": "2027-01-10",
+      "window_end": "2027-01-25",
+      "next_check_kst": "2027-01-08",
+      "priority": "P1",
+      "source_urls": [
+        "https://investor.tsmc.com/"
+      ],
+      "verify": "CoWoS/SoIC/첨단 로직·베이스다이 capacity, CapEx",
+      "notes": "정확일 미확정",
+      "source_last_checked_kst": "",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "P02",
+      "event": "NVIDIA FY27 Q4 / AMD CY26 Q4",
+      "status": "ESTIMATED_WINDOW",
+      "window_start": "2027-01-25",
+      "window_end": "2027-03-05",
+      "next_check_kst": "2027-01-08",
+      "priority": "P1",
+      "source_urls": [
+        "https://investor.nvidia.com/",
+        "https://ir.amd.com/"
+      ],
+      "verify": "제품별 가속기 출하, HBM 탑재 용량/스택, Rubin/MI 플랫폼 램프",
+      "notes": "두 기업 일정은 별도 확인; 범위는 예상",
+      "source_last_checked_kst": "",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "H02",
+      "event": "2028 HBM 협상 초기",
+      "status": "ESTIMATED_WINDOW",
+      "window_start": "2027-04-01",
+      "window_end": "2027-07-31",
+      "next_check_kst": "2027-04-01",
+      "priority": "P0",
+      "source_urls": [
+        "https://www.trendforce.com/research-tags/hbm?tab=reports",
+        "https://www.samsung.com/global/ir/ir-events-presentations/events/",
+        "https://news.skhynix.com/en/",
+        "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+      ],
+      "verify": "동일 세대 실체결 $/Gb, GB/stack, 최소 구매량, 수량·가격 하한, 신규/갱신, 미판매 물량",
+      "notes": "협상 추정 구간; 실제 체결·공개일 없음, 전년도 패턴 기반",
+      "source_last_checked_kst": "",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "H03",
+      "event": "2028 HBM 계약 추가 확인",
+      "status": "ESTIMATED_WINDOW",
+      "window_start": "2027-09-01",
+      "window_end": "2027-11-30",
+      "next_check_kst": "2027-09-01",
+      "priority": "P0",
+      "source_urls": [
+        "https://www.trendforce.com/research-tags/hbm?tab=reports",
+        "https://www.samsung.com/global/ir/ir-events-presentations/events/",
+        "https://news.skhynix.com/en/",
+        "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+      ],
+      "verify": "2028 가격·물량 합의 여부, 고객별 제품믹스, 재협상 및 HBM4E/차세대 비중",
+      "notes": "일정 추정, 공시 의무 없음",
+      "source_last_checked_kst": "",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "F01",
+      "event": "SK M15X ramp",
+      "status": "COMPANY_TARGET",
+      "window_start": "2026-12-01",
+      "window_end": "2026-12-31",
+      "next_check_kst": "2026-12-18",
+      "priority": "P0",
+      "source_urls": [
+        "https://news.skhynix.com/en/q3-2026-business-results/"
+      ],
+      "verify": "최대 생산능력 도달 여부, 실제 WPM·양품 출하",
+      "notes": "기존 조사에서 수집한 회사 목표, 이번 원문 재검증 안 함",
+      "source_last_checked_kst": "",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "F02",
+      "event": "SK 용인 Y1 첫 클린룸",
+      "status": "COMPANY_TARGET",
+      "window_start": "2027-02-01",
+      "window_end": "2027-02-28",
+      "next_check_kst": "2027-02-01",
+      "priority": "P1",
+      "source_urls": [
+        "https://news.skhynix.com/en/new-facility-investment-for-yongin-semiconductor-cluster/"
+      ],
+      "verify": "클린룸 개방→장비→투입→인증→판매; 각 날짜 분리",
+      "notes": "기존 회사 목표, 이번 재검증 안 함",
+      "source_last_checked_kst": "",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "F03",
+      "event": "Micron 싱가포르 HBM 패키징",
+      "status": "COMPANY_TARGET",
+      "window_start": "2027-01-01",
+      "window_end": "2027-03-31",
+      "next_check_kst": "2026-12-18",
+      "priority": "P1",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+        "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+      ],
+      "verify": "패키징 capacity 증설과 전공정 별개; 실제 램프와 출하",
+      "notes": "early 2027 목표를 Q1 범위로 해석, 기존 자료",
+      "source_last_checked_kst": "",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "F04",
+      "event": "Micron Tongluo/Idaho ID1",
+      "status": "MIXED_TARGET_REPORT",
+      "window_start": "2027-05-01",
+      "window_end": "2027-09-30",
+      "next_check_kst": "2027-03-01",
+      "priority": "P1",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+        "https://www.trendforce.com/news/2026/10/06/news-micron-sees-tighter-memory-supply-through-fy28-when-will-the-big-threes-new-capacity-arrive/"
+      ],
+      "verify": "Tongluo 실질 출하, Idaho 장비/웨이퍼 투입/판매 시작",
+      "notes": "Tongluo 회사 목표, Idaho 산업 보도; 구분",
+      "source_last_checked_kst": "",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "F05",
+      "event": "삼성 P5 / 용인 첫 팹",
+      "status": "REPORTED_TARGET",
+      "window_start": "2028-01-01",
+      "window_end": "2029-12-31",
+      "next_check_kst": "2027-04-01",
+      "priority": "P1",
+      "source_urls": [
+        "https://www.trendforce.com/news/2026/10/06/news-micron-sees-tighter-memory-supply-through-fy28-when-will-the-big-threes-new-capacity-arrive/",
+        "https://www.samsung.com/global/ir/ir-events-presentations/events/"
+      ],
+      "verify": "2028 P5, 2029 용인 보도 일정; 변경, WPM, 램프업",
+      "notes": "공식 확정일 아님, 과거 보도",
+      "source_last_checked_kst": "",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "F06",
+      "event": "SK 용인 Y2",
+      "status": "COMPANY_TARGET",
+      "window_start": "2029-06-01",
+      "window_end": "2029-06-30",
+      "next_check_kst": "2027-07-01",
+      "priority": "P2",
+      "source_urls": [
+        "https://news.skhynix.com/en/fab-facility-investment-2026/"
+      ],
+      "verify": "클린룸 목표·장비·출하; Y1과 중복 금지",
+      "notes": "기존 회사 목표; 생산 시작일 아님",
+      "source_last_checked_kst": "",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "X01",
+      "event": "CXMT HBM3E/DDR5 수율 및 출하",
+      "status": "EVENT_DRIVEN",
+      "window_start": null,
+      "window_end": null,
+      "next_check_kst": "2026-12-15",
+      "priority": "P1",
+      "source_urls": [
+        "https://www.cxmt.com/",
+        "https://epoch.ai/publications/huaweis-roadmap-to-2031",
+        "https://techstatecraft.org/compute/"
+      ],
+      "verify": "실측 WPM, 수율 분모, 양품, 고객 인증, bandwidth/용량/세대, HBM4 진척",
+      "notes": "분기별 가설 점검, 숫자 미공개면 unknown",
+      "source_last_checked_kst": "",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "X02",
+      "event": "원판/TSV/base die/CoWoS/HBF 병목",
+      "status": "EVENT_DRIVEN",
+      "window_start": null,
+      "window_end": null,
+      "next_check_kst": "2026-12-18",
+      "priority": "P1",
+      "source_urls": [
+        "https://www.semi.org/",
+        "https://www.trendforce.com/research/ai-server-data-center",
+        "https://investor.tsmc.com/",
+        "https://www.sandisk.com/company/newsroom"
+      ],
+      "verify": "300mm silicon 실제 공급, DRAM 전공정, TSV·접합, base die, CoWoS, HBF 샘플/양산, 가동률",
+      "notes": "웨이퍼 원판과 fab capacity 혼동 금지",
+      "source_last_checked_kst": "",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "R00",
+      "event": "Ramp 12월 발표",
+      "status": "CONFIRMED_DATE_LOCAL",
+      "window_start": "2026-12-09",
+      "window_end": "2026-12-10",
+      "next_check_kst": "2026-12-10",
+      "priority": "P1",
+      "source_urls": [
+        "https://fred.stlouisfed.org/releases/calendar?rid=23&y=2026",
+        "https://ramp.com/data/ai-index"
+      ],
+      "verify": "AI 지출, 토큰, 혼합단가, 도입률, 공급자 mix",
+      "notes": "미국 중부 12/9; 실제 공개 여부 미확인; KST 당일/익일 재확인",
+      "source_last_checked_kst": "2026-12-09",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "R01",
+      "event": "Ramp 월간 발표",
+      "status": "PREVIOUSLY_VERIFIED_SCHEDULE",
+      "window_start": "2027-01-13",
+      "window_end": "2027-01-14",
+      "next_check_kst": "2027-01-13",
+      "priority": "P1",
+      "source_urls": [
+        "https://alfred.stlouisfed.org/releases/calendar?rid=23&y=2027",
+        "https://ramp.com/data/ai-index"
+      ],
+      "verify": "토큰/결제/실효가격, 공급자 mix·도입률",
+      "notes": "2026-12-08 캘린더에 기록된 미국 중부 날짜; 이번 2027 전체 일정 재검증 안 함",
+      "source_last_checked_kst": "2026-12-08",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "R02",
+      "event": "Ramp 월간 발표",
+      "status": "PREVIOUSLY_VERIFIED_SCHEDULE",
+      "window_start": "2027-02-10",
+      "window_end": "2027-02-11",
+      "next_check_kst": "2027-02-10",
+      "priority": "P1",
+      "source_urls": [
+        "https://alfred.stlouisfed.org/releases/calendar?rid=23&y=2027",
+        "https://ramp.com/data/ai-index"
+      ],
+      "verify": "토큰/결제/실효가격, 공급자 mix·도입률",
+      "notes": "2026-12-08 캘린더에 기록된 미국 중부 날짜; 이번 2027 전체 일정 재검증 안 함",
+      "source_last_checked_kst": "2026-12-08",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "R03",
+      "event": "Ramp 월간 발표",
+      "status": "PREVIOUSLY_VERIFIED_SCHEDULE",
+      "window_start": "2027-03-10",
+      "window_end": "2027-03-11",
+      "next_check_kst": "2027-03-10",
+      "priority": "P1",
+      "source_urls": [
+        "https://alfred.stlouisfed.org/releases/calendar?rid=23&y=2027",
+        "https://ramp.com/data/ai-index"
+      ],
+      "verify": "토큰/결제/실효가격, 공급자 mix·도입률",
+      "notes": "2026-12-08 캘린더에 기록된 미국 중부 날짜; 이번 2027 전체 일정 재검증 안 함",
+      "source_last_checked_kst": "2026-12-08",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "R04",
+      "event": "Ramp 월간 발표",
+      "status": "PREVIOUSLY_VERIFIED_SCHEDULE",
+      "window_start": "2027-04-14",
+      "window_end": "2027-04-15",
+      "next_check_kst": "2027-04-14",
+      "priority": "P1",
+      "source_urls": [
+        "https://alfred.stlouisfed.org/releases/calendar?rid=23&y=2027",
+        "https://ramp.com/data/ai-index"
+      ],
+      "verify": "토큰/결제/실효가격, 공급자 mix·도입률",
+      "notes": "2026-12-08 캘린더에 기록된 미국 중부 날짜; 이번 2027 전체 일정 재검증 안 함",
+      "source_last_checked_kst": "2026-12-08",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "R05",
+      "event": "Ramp 월간 발표",
+      "status": "PREVIOUSLY_VERIFIED_SCHEDULE",
+      "window_start": "2027-05-12",
+      "window_end": "2027-05-13",
+      "next_check_kst": "2027-05-12",
+      "priority": "P1",
+      "source_urls": [
+        "https://alfred.stlouisfed.org/releases/calendar?rid=23&y=2027",
+        "https://ramp.com/data/ai-index"
+      ],
+      "verify": "토큰/결제/실효가격, 공급자 mix·도입률",
+      "notes": "2026-12-08 캘린더에 기록된 미국 중부 날짜; 이번 2027 전체 일정 재검증 안 함",
+      "source_last_checked_kst": "2026-12-08",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "R06",
+      "event": "Ramp 월간 발표",
+      "status": "PREVIOUSLY_VERIFIED_SCHEDULE",
+      "window_start": "2027-06-09",
+      "window_end": "2027-06-10",
+      "next_check_kst": "2027-06-09",
+      "priority": "P1",
+      "source_urls": [
+        "https://alfred.stlouisfed.org/releases/calendar?rid=23&y=2027",
+        "https://ramp.com/data/ai-index"
+      ],
+      "verify": "토큰/결제/실효가격, 공급자 mix·도입률",
+      "notes": "2026-12-08 캘린더에 기록된 미국 중부 날짜; 이번 2027 전체 일정 재검증 안 함",
+      "source_last_checked_kst": "2026-12-08",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "R07",
+      "event": "Ramp 월간 발표",
+      "status": "PREVIOUSLY_VERIFIED_SCHEDULE",
+      "window_start": "2027-07-14",
+      "window_end": "2027-07-15",
+      "next_check_kst": "2027-07-14",
+      "priority": "P1",
+      "source_urls": [
+        "https://alfred.stlouisfed.org/releases/calendar?rid=23&y=2027",
+        "https://ramp.com/data/ai-index"
+      ],
+      "verify": "토큰/결제/실효가격, 공급자 mix·도입률",
+      "notes": "2026-12-08 캘린더에 기록된 미국 중부 날짜; 이번 2027 전체 일정 재검증 안 함",
+      "source_last_checked_kst": "2026-12-08",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "R08",
+      "event": "Ramp 월간 발표",
+      "status": "PREVIOUSLY_VERIFIED_SCHEDULE",
+      "window_start": "2027-08-11",
+      "window_end": "2027-08-12",
+      "next_check_kst": "2027-08-11",
+      "priority": "P1",
+      "source_urls": [
+        "https://alfred.stlouisfed.org/releases/calendar?rid=23&y=2027",
+        "https://ramp.com/data/ai-index"
+      ],
+      "verify": "토큰/결제/실효가격, 공급자 mix·도입률",
+      "notes": "2026-12-08 캘린더에 기록된 미국 중부 날짜; 이번 2027 전체 일정 재검증 안 함",
+      "source_last_checked_kst": "2026-12-08",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "R09",
+      "event": "Ramp 월간 발표",
+      "status": "PREVIOUSLY_VERIFIED_SCHEDULE",
+      "window_start": "2027-09-08",
+      "window_end": "2027-09-09",
+      "next_check_kst": "2027-09-08",
+      "priority": "P1",
+      "source_urls": [
+        "https://alfred.stlouisfed.org/releases/calendar?rid=23&y=2027",
+        "https://ramp.com/data/ai-index"
+      ],
+      "verify": "토큰/결제/실효가격, 공급자 mix·도입률",
+      "notes": "2026-12-08 캘린더에 기록된 미국 중부 날짜; 이번 2027 전체 일정 재검증 안 함",
+      "source_last_checked_kst": "2026-12-08",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "R10",
+      "event": "Ramp 월간 발표",
+      "status": "PREVIOUSLY_VERIFIED_SCHEDULE",
+      "window_start": "2027-10-13",
+      "window_end": "2027-10-14",
+      "next_check_kst": "2027-10-13",
+      "priority": "P1",
+      "source_urls": [
+        "https://alfred.stlouisfed.org/releases/calendar?rid=23&y=2027",
+        "https://ramp.com/data/ai-index"
+      ],
+      "verify": "토큰/결제/실효가격, 공급자 mix·도입률",
+      "notes": "2026-12-08 캘린더에 기록된 미국 중부 날짜; 이번 2027 전체 일정 재검증 안 함",
+      "source_last_checked_kst": "2026-12-08",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "R11",
+      "event": "Ramp 월간 발표",
+      "status": "PREVIOUSLY_VERIFIED_SCHEDULE",
+      "window_start": "2027-11-10",
+      "window_end": "2027-11-11",
+      "next_check_kst": "2027-11-10",
+      "priority": "P1",
+      "source_urls": [
+        "https://alfred.stlouisfed.org/releases/calendar?rid=23&y=2027",
+        "https://ramp.com/data/ai-index"
+      ],
+      "verify": "토큰/결제/실효가격, 공급자 mix·도입률",
+      "notes": "2026-12-08 캘린더에 기록된 미국 중부 날짜; 이번 2027 전체 일정 재검증 안 함",
+      "source_last_checked_kst": "2026-12-08",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "R12",
+      "event": "Ramp 월간 발표",
+      "status": "PREVIOUSLY_VERIFIED_SCHEDULE",
+      "window_start": "2027-12-08",
+      "window_end": "2027-12-09",
+      "next_check_kst": "2027-12-08",
+      "priority": "P1",
+      "source_urls": [
+        "https://alfred.stlouisfed.org/releases/calendar?rid=23&y=2027",
+        "https://ramp.com/data/ai-index"
+      ],
+      "verify": "토큰/결제/실효가격, 공급자 mix·도입률",
+      "notes": "2026-12-08 캘린더에 기록된 미국 중부 날짜; 이번 2027 전체 일정 재검증 안 함",
+      "source_last_checked_kst": "2026-12-08",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "SEC1",
+      "event": "SEC 13F 2026-Q4",
+      "status": "FILING_DEADLINE_US",
+      "window_start": "2027-02-16",
+      "window_end": "2027-02-16",
+      "next_check_kst": "2027-02-01",
+      "priority": "P2",
+      "source_urls": [
+        "https://www.sec.gov/rules-regulations/staff-guidance/frequently-asked-questions-about-form-13f"
+      ],
+      "verify": "16개 매니저 원문, 실제 제출일·주식 수·옵션 분리",
+      "notes": "미국 현지 법정 마감일; 실제 공개일과 다름",
+      "source_last_checked_kst": "2026-12-09",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "SEC2",
+      "event": "SEC 13F 2027-Q1",
+      "status": "FILING_DEADLINE_US",
+      "window_start": "2027-05-17",
+      "window_end": "2027-05-17",
+      "next_check_kst": "2027-05-03",
+      "priority": "P2",
+      "source_urls": [
+        "https://www.sec.gov/rules-regulations/staff-guidance/frequently-asked-questions-about-form-13f"
+      ],
+      "verify": "16개 매니저 원문, 실제 제출일·주식 수·옵션 분리",
+      "notes": "미국 현지 법정 마감일; 실제 공개일과 다름",
+      "source_last_checked_kst": "2026-12-09",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "SEC3",
+      "event": "SEC 13F 2027-Q2",
+      "status": "FILING_DEADLINE_US",
+      "window_start": "2027-08-16",
+      "window_end": "2027-08-16",
+      "next_check_kst": "2027-08-02",
+      "priority": "P2",
+      "source_urls": [
+        "https://www.sec.gov/rules-regulations/staff-guidance/frequently-asked-questions-about-form-13f"
+      ],
+      "verify": "16개 매니저 원문, 실제 제출일·주식 수·옵션 분리",
+      "notes": "미국 현지 법정 마감일; 실제 공개일과 다름",
+      "source_last_checked_kst": "2026-12-09",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "SEC4",
+      "event": "SEC 13F 2027-Q3",
+      "status": "FILING_DEADLINE_US",
+      "window_start": "2027-11-15",
+      "window_end": "2027-11-15",
+      "next_check_kst": "2027-11-01",
+      "priority": "P2",
+      "source_urls": [
+        "https://www.sec.gov/rules-regulations/staff-guidance/frequently-asked-questions-about-form-13f"
+      ],
+      "verify": "16개 매니저 원문, 실제 제출일·주식 수·옵션 분리",
+      "notes": "미국 현지 법정 마감일; 실제 공개일과 다름",
+      "source_last_checked_kst": "2026-12-09",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "SEC5",
+      "event": "SEC 13F 2027-Q4",
+      "status": "FILING_DEADLINE_US",
+      "window_start": "2028-02-14",
+      "window_end": "2028-02-14",
+      "next_check_kst": "2028-02-01",
+      "priority": "P2",
+      "source_urls": [
+        "https://www.sec.gov/rules-regulations/staff-guidance/frequently-asked-questions-about-form-13f"
+      ],
+      "verify": "16개 매니저 원문, 실제 제출일·주식 수·옵션 분리",
+      "notes": "미국 현지 법정 마감일; 실제 공개일과 다름",
+      "source_last_checked_kst": "2026-12-09",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "Q1K",
+      "event": "삼성/SK 1분기 실적",
+      "status": "ESTIMATED_WINDOW",
+      "window_start": "2027-04-01",
+      "window_end": "2027-04-31",
+      "next_check_kst": "2027-04-01",
+      "priority": "P0",
+      "source_urls": [
+        "https://www.samsung.com/global/ir/ir-events-presentations/events/",
+        "https://news.skhynix.com/en/",
+        "https://dart.fss.or.kr/"
+      ],
+      "verify": "삼성 잠정/상세 분리, SK 실제 매출·OP·ASP·bit growth·계약·재고",
+      "notes": "월간 예상; 삼성 공식 FAQ 통상 4/7/10월, SK 별도 확인",
+      "source_last_checked_kst": "2026-12-09",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "Q1C",
+      "event": "Alphabet/Amazon 1분기 실적",
+      "status": "ESTIMATED_WINDOW",
+      "window_start": "2027-04-20",
+      "window_end": "2027-05-10",
+      "next_check_kst": "2027-04-01",
+      "priority": "P1",
+      "source_urls": [
+        "https://abc.xyz/investor/",
+        "https://ir.aboutamazon.com/"
+      ],
+      "verify": "CapEx, FCF, ROE, 장부자본, 클라우드·AI 수요/마진",
+      "notes": "정확일 미확정",
+      "source_last_checked_kst": "",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "Q2K",
+      "event": "삼성/SK 2분기 실적",
+      "status": "ESTIMATED_WINDOW",
+      "window_start": "2027-07-01",
+      "window_end": "2027-07-31",
+      "next_check_kst": "2027-07-01",
+      "priority": "P0",
+      "source_urls": [
+        "https://www.samsung.com/global/ir/ir-events-presentations/events/",
+        "https://news.skhynix.com/en/",
+        "https://dart.fss.or.kr/"
+      ],
+      "verify": "삼성 잠정/상세 분리, SK 실제 매출·OP·ASP·bit growth·계약·재고",
+      "notes": "월간 예상; 삼성 공식 FAQ 통상 4/7/10월, SK 별도 확인",
+      "source_last_checked_kst": "2026-12-09",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "Q2C",
+      "event": "Alphabet/Amazon 2분기 실적",
+      "status": "ESTIMATED_WINDOW",
+      "window_start": "2027-07-20",
+      "window_end": "2027-08-10",
+      "next_check_kst": "2027-07-01",
+      "priority": "P1",
+      "source_urls": [
+        "https://abc.xyz/investor/",
+        "https://ir.aboutamazon.com/"
+      ],
+      "verify": "CapEx, FCF, ROE, 장부자본, 클라우드·AI 수요/마진",
+      "notes": "정확일 미확정",
+      "source_last_checked_kst": "",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "Q3K",
+      "event": "삼성/SK 3분기 실적",
+      "status": "ESTIMATED_WINDOW",
+      "window_start": "2027-10-01",
+      "window_end": "2027-10-31",
+      "next_check_kst": "2027-10-01",
+      "priority": "P0",
+      "source_urls": [
+        "https://www.samsung.com/global/ir/ir-events-presentations/events/",
+        "https://news.skhynix.com/en/",
+        "https://dart.fss.or.kr/"
+      ],
+      "verify": "삼성 잠정/상세 분리, SK 실제 매출·OP·ASP·bit growth·계약·재고",
+      "notes": "월간 예상; 삼성 공식 FAQ 통상 4/7/10월, SK 별도 확인",
+      "source_last_checked_kst": "2026-12-09",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "Q3C",
+      "event": "Alphabet/Amazon 3분기 실적",
+      "status": "ESTIMATED_WINDOW",
+      "window_start": "2027-10-20",
+      "window_end": "2027-11-10",
+      "next_check_kst": "2027-10-01",
+      "priority": "P1",
+      "source_urls": [
+        "https://abc.xyz/investor/",
+        "https://ir.aboutamazon.com/"
+      ],
+      "verify": "CapEx, FCF, ROE, 장부자본, 클라우드·AI 수요/마진",
+      "notes": "정확일 미확정",
+      "source_last_checked_kst": "",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "M02",
+      "event": "Micron FY27 Q2/Q3/Q4",
+      "status": "ESTIMATED_WINDOW",
+      "window_start": "2027-03-15",
+      "window_end": "2027-10-10",
+      "next_check_kst": "2027-03-01",
+      "priority": "P0",
+      "source_urls": [
+        "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+      ],
+      "verify": "3/6/9월 통상 분기 발표, 다음 가이던스와 실제 차이, 계약·출하·마진",
+      "notes": "각 분기 공식 일정 발표되면 별도 행 추가; 전체 기간은 단일 이벤트 아님",
+      "source_last_checked_kst": "",
+      "recorded_kst": "2026-12-09"
+    }
+  ],
+  "recurring": [
+    {
+      "id": "D01",
+      "event": "DRAM 현물",
+      "cadence": "trading_day",
+      "next_check_kst": "2026-12-10",
+      "priority": "P2",
+      "source_urls": [
+        "https://www.dramexchange.com/"
+      ],
+      "verify": "DDR4/DDR5 품목·단위·시각; HBM proxy 금지",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "D02",
+      "event": "TrendForce DRAM/NAND bulletin",
+      "cadence": "weekly",
+      "next_check_kst": "2026-12-16",
+      "priority": "P1",
+      "source_urls": [
+        "https://www.trendforce.com/research/ai-server-data-center",
+        "https://www.dramexchange.com/"
+      ],
+      "verify": "재고/주문/공급 및 ASP 전망 수정; 공개 요약만",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "D03",
+      "event": "Server DIMM/DRAM/NAND 고정가",
+      "cadence": "monthly_end",
+      "next_check_kst": "2026-12-28",
+      "priority": "P0",
+      "source_urls": [
+        "https://www.trendforce.com/research/download/RP261130FX",
+        "https://www.trendforce.com/research/ai-server-data-center",
+        "https://www.dramexchange.com/"
+      ],
+      "verify": "용량별 서버 가격 우선; 무료 표 오래된 날짜 확인",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "D04",
+      "event": "HBM bulletin/market dynamics",
+      "cadence": "monthly_or_event",
+      "next_check_kst": "2026-12-10",
+      "priority": "P0",
+      "source_urls": [
+        "https://www.trendforce.com/research-tags/hbm?tab=reports"
+      ],
+      "verify": "동일 제품 계약가격, 혼합 ASP, 실제 물량, 계약 재협상",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "D05",
+      "event": "OpenRouter/06.ai",
+      "cadence": "weekly",
+      "next_check_kst": "2026-12-10",
+      "priority": "P1",
+      "source_urls": [
+        "https://openrouter.ai/rankings",
+        "https://06.ai/trackers/openrouter/"
+      ],
+      "verify": "토큰, 고객 지출 추정, 실효가격, 모델 mix",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "D06",
+      "event": "METR/Epoch/학습효율",
+      "cadence": "weekly_or_event",
+      "next_check_kst": "2026-12-15",
+      "priority": "P2",
+      "source_urls": [
+        "https://metr.org/",
+        "https://epoch.ai/trends"
+      ],
+      "verify": "같은 품질의 과제 비용과 실제 컴퓨팅; frontier 총개발비 분리",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "D07",
+      "event": "Menlo 신규 보고",
+      "cadence": "monthly_check",
+      "next_check_kst": "2027-01-08",
+      "priority": "P2",
+      "source_urls": [
+        "https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/"
+      ],
+      "verify": "기업 AI 지출 및 token mix; 실측 vs 추정",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "D08",
+      "event": "CXMT/공장/패키징",
+      "cadence": "weekly_or_event",
+      "next_check_kst": "2026-12-15",
+      "priority": "P1",
+      "source_urls": [
+        "https://www.cxmt.com/",
+        "https://www.trendforce.com/research/ai-server-data-center",
+        "https://news.skhynix.com/en/",
+        "https://www.samsung.com/global/ir/ir-events-presentations/events/"
+      ],
+      "verify": "생산능력, 실제 투입, 양품, 고객 인증, 신규 증설",
+      "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "D09",
+      "event": "주가/PBR/환율",
+      "cadence": "trading_day",
+      "next_check_kst": "2026-12-10",
+      "priority": "P1",
+      "source_urls": [
+        "https://dart.fss.or.kr/",
+        "https://www.samsung.com/global/ir/ir-events-presentations/events/",
+        "https://news.skhynix.com/en/",
+        "https://abc.xyz/investor/",
+        "https://ir.aboutamazon.com/"
+      ],
+      "verify": "시가총액/자기자본/실제 OP/순익/EPS/BPS/ROE, 원달러; KRX/거래소 공식 가격 우선",
+      "recorded_kst": "2026-12-09"
+    }
+  ]
+}

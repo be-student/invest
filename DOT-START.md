@@ -1,0 +1,10 @@
+# Dot — 투자 연구 시작점
+
+갱신: 2026-12-09 KST. 이 파일은 실행 중인 자동화가 아니라 수동/연결된 Dot을 위한 진입점이다.
+
+1. [연구 재개 체크포인트](wiki/semiconductor-cycle-checkpoint-2026-12-09.md)
+2. [발표 및 점검 큐 JSON](tracking/semiconductor-research-queue.json)
+3. [기존 전체 캘린더](wiki/release-calendar.md) / [점검 이력](wiki/check-log.md)
+4. [HBM 보정 모델 v3](research/2026-12-09/hbm-price-volume/calibrated-model-v3/README.md)
+
+우선순위: 12/10 Broadcom 및 삼성 IR, 12/18 Micron, 12월 말 서버 DRAM·NAND 고정가, 2027년 1월 삼성/SK 실적, 1~2월 Alphabet/Amazon, 4~7월 및 9~11월 2028 HBM 계약. 공개 원문·실제 실적 우선, 증권사 전망 제외, 발표일과 점검일 구분. 기존 자료 보존. 개인 자산 및 자동 거래 금지.

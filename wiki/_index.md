@@ -1,5 +1,5 @@
 # Knowledge wiki index
-갱신 2026-12-08 KST. 공식 Anthropic Wiki 방식의 로컬 Git 적용.
+갱신 2026-12-09 KST. 공식 Anthropic Wiki 방식의 로컬 Git 적용.
 
 ## 산업 지식
 [[ai-usage-and-spend]] — OpenRouter, Ramp, Menlo 토큰·실결제·모델 믹스
@@ -14,3 +14,5 @@
 [[investor-13f]] — 유명 투자 운용사 SEC 13F 원문 및 공시 일정
 
 [[hbm-price-volume-and-cxmt-2026-12-09]] — HBM raw 단가·웨이퍼·양품 생산량·실적 민감도
+
+[[semiconductor-cycle-checkpoint-2026-12-09]] — Dot 연구 재개, 실제 발표 일정 및 반증 기준
