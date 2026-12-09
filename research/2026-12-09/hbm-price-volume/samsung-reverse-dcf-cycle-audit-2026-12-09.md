@@ -1,0 +1,20 @@
+# Reverse DCF cycle audit — 2026-12-09 KST
+
+User-supplied video transcript (original URL/worksheet unavailable) claims Samsung 170k KRW implies a 0.13-year excess-profit duration, 2028 onward OP 45–60T after 2027 consensus, and 70k requires persistent impairment. Audit independently using existing v3 model, no brokerage forecasts in baseline. Transcript figures used only to test claims, not as facts.
+
+## Observed inputs and issues
+2026-12-09 Samsung common close 182400, common cap 1066.4T; preferred cap 121.6T, combined 1188T (https://bamsise.co.kr/stock/005930 ; https://memorystock.org/stock/156). Video 994T at 170k appears common-only; underlying model not obtained. Compare whole company cash flows to all equity claims, adjust NCI if material. Samsung Q3 2026 actual OP 107.4T (issuer Oct 29 https://news.samsungsemiconductor.com/global/samsung-electronics-announces-third-quarter-2026-results/). 9M OP approximately 254.2T, CFO 243.942116T, PPE acquisition 58.153127T, intangible acquisition 2.474519T, simple CFO less both 183.31447T, conversion 72.1%; https://images.samsung.com/kdp/ir/financial-info/2026/2026_con_quarter03_cf.pdf (Nov filing, text verified, PDF image access failed). Q3 CFO 98.6T less PPE increase 26.9T => 66.8% of OP, excludes intangibles; 9/30 net cash 197.6T from Oct 29 IR slide 15 https://file.alphasquare.co.kr/media/pdfs/company-ir/20261029%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90_2026%EB%85%84_3%EB%B6%84%EA%B8%B0_%EA%B2%BD%EC%98%81%EC%8B%A4%EC%A0%81_%EB%B0%9C%ED%91%9C.pdf (extracted text; image failed). CFO-capex is not exact FCFF; tax/working capital timing, financing income, noncontrolling interests matter. Transcript 3510T perpetual value times 10.08% implies FCF 353.808T, 92.1% of 384T OP, not observed conversion. 0.13-year linear value interpolation is not proof of a time duration; exact worksheet unavailable.
+
+## Model
+Reference v3 OP peaks Samsung 523.157T, SK 406.431T (conditional estimates). 2027–30 fixed stress factors [1,.5,.15,.1]. 2031–35 linear recovery from .1 to terminal fraction f; post-2035 constant nominal OP, g=0. FCF=k*OP, k=.5/.65/.75, simplified after-tax/reinvestment conversion. V=cash+sum(k*OP[t]/(1+r)^t)+k*OP[2035]/r/(1+r)^9. Use Samsung cash 197.6T, r=.1008, cap 1188T, px 182400; SK cash 98.5T, r=.12, cap 868.7T, px 1229000 (prior snapshot, not freshly verified). Treat 9/30 net cash as provisional year-end proxy, omit Q4 incremental cash and payouts; update with actual year-end, no double counting earlier 2026 FCF. WACC-like sensitivity not full audited enterprise value bridge; no separately added dividends because FCF already included. Constant common/preferred relative price, share count. No brokerage forecasts.
+Samsung price KRW matrix rows k=.5/.65/.75, columns f=.1/.2/.3/.5/.7:
+117780,140379,162978,208177,253376
+144012,173391,202770,261529,320287
+161500,195399,229298,297097,364895
+SK:
+711874,834820,957765,1203655,1449546
+883630,1043459,1203288,1522946,1842604
+998135,1182553,1366970,1735806,2104642
+Current implied f Samsung 38.6/23.1/16.2%, SK 52.1/31.6/22.5%. At k=.65, immediate constant OP needed 153.6/142.2T; if v3 2027 received then 2028 onward constant OP needed 116.3/110.5T. Video 614T 2027 sensitivity only: Samsung normalized OP 107.2T at k=.65, or 84.6T at .75. At 70k Samsung combined cap approx 456T; 2027 alone at k=.65 plus 197.6T cash implies approx 77.8k with all later FCF zero. At .50 approx 66.8k, so not unconditional floor; no claim of impossibility or future trading floor. Market price may deviate from intrinsic model.
+## Conclusions and next steps
+Severe downcycle plus ordinary partial recovery can support current valuation; the timing, cash conversion and recovery level are jointly unidentified. Don't infer 2027 peak or permanent impairment solely from price. Model not validated; compare actual OP and normalized FCF, update Q4 cash, same-SKU contracts, bit volume, fab events. Preserve prior PBR model and history, no automatic trading or schedules. Next review 2026-12-18 Micron, then end-Dec contract prices and January company reports; see DOT-START.md.

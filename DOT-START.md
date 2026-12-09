@@ -8,3 +8,7 @@
 4. [HBM 보정 모델 v3](research/2026-12-09/hbm-price-volume/calibrated-model-v3/README.md)
 
 우선순위: 12/10 Broadcom 및 삼성 IR, 12/18 Micron, 12월 말 서버 DRAM·NAND 고정가, 2027년 1월 삼성/SK 실적, 1~2월 Alphabet/Amazon, 4~7월 및 9~11월 2028 HBM 계약. 공개 원문·실제 실적 우선, 증권사 전망 제외, 발표일과 점검일 구분. 기존 자료 보존. 개인 자산 및 자동 거래 금지.
+
+
+## 2026-12-09 Reverse DCF audit
+[Video claim vs v3 independent cash-flow/recovery audit](research/2026-12-09/hbm-price-volume/samsung-reverse-dcf-cycle-audit-2026-12-09.md). Use alongside checkpoint; no original video worksheet obtained.
