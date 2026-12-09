@@ -16,3 +16,6 @@ Free-first source catalog (2026-12-09): [public HBM sources](../research/2026-12
 
 
 2026-12-09: [HBM price and relative valuation exposure](../research/2026-12-09/hbm-price-volume/relative-hbm-price-exposure.md), with separate Nov 18 roadshow press-relay numeric rows. No confirmed customer-specific price or volume.
+
+
+2026-12-09: [Revenue-anchored calibrated model v3](../research/2026-12-09/hbm-price-volume/calibrated-model-v3/README.md). Actual historical revenue/OP, forecast-vintage conflicts, pseudo-holdout, fab milestones, raw wafer bottleneck and conditional 2027–30 scenarios. Base HBM OP shares Samsung 10.6%, SK 13.7%; no measured product-level profit; replaces earlier draft as preferred scenario only, not verified forecast.

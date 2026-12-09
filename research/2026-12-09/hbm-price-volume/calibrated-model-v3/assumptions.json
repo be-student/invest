@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-09",
+  "fx": 1450,
+  "market26_USD_B": 58.6,
+  "market26_ASP_USD_GB": 13.36,
+  "market26_GB_B": 4.38622754491018,
+  "Q3_global_HBM_market_USD_B": 15,
+  "Q3_HBM_unit_cost_USD_GB": 8,
+  "good_GB_per_wafer": 800,
+  "good_GB_range": [
+    650,
+    1000
+  ],
+  "quarter_shares": [
+    0.2,
+    0.23,
+    0.27,
+    0.3
+  ],
+  "tax_fraction": 0.25,
+  "retention": 0.6,
+  "companies": {
+    "Samsung": {
+      "r": 195.3,
+      "o": 107.4,
+      "ds": 147.1,
+      "dso": 106.5,
+      "share": 0.32673267326732675,
+      "cap": 1188,
+      "px": 182400,
+      "book": 650,
+      "shares": 6.65
+    },
+    "SK": {
+      "r": 104.6155,
+      "o": 83.3338,
+      "ds": 104.6155,
+      "dso": 83.3338,
+      "share": 0.49504950495049505,
+      "cap": 868.7,
+      "px": 1229000,
+      "book": 317,
+      "shares": 0.7068
+    }
+  },
+  "cases": [
+    [
+      "low",
+      4,
+      2.5,
+      0.36,
+      0.44,
+      10,
+      0.9,
+      0.05
+    ],
+    [
+      "base",
+      5.5,
+      3.3,
+      0.4,
+      0.4,
+      9,
+      1,
+      0.1
+    ],
+    [
+      "high",
+      7,
+      3.7,
+      0.42,
+      0.38,
+      8,
+      1.1,
+      0.15
+    ]
+  ],
+  "case_fields": [
+    "case",
+    "global_GB_B",
+    "ASP_USD_Gb",
+    "Samsung_bit_share",
+    "SK_bit_share",
+    "HBM_cost_USD_GB",
+    "nonHBM_price_factor",
+    "nonHBM_volume_growth"
+  ],
+  "nonHBM_unit_cost_factor": 0.95,
+  "stress": [
+    [
+      2027,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      2028,
+      0.5,
+      1.3,
+      0.8,
+      0.95
+    ],
+    [
+      2029,
+      0.15,
+      1.56,
+      0.45,
+      0.9
+    ],
+    [
+      2030,
+      0.1,
+      1.716,
+      0.3,
+      0.85
+    ]
+  ],
+  "stress_fields": [
+    "year",
+    "total_OP_fraction_of_2027",
+    "HBM_volume_factor",
+    "HBM_price_factor",
+    "HBM_cost_factor"
+  ]
+}

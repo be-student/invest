@@ -1,0 +1,212 @@
+{
+  "S25": {
+    "url": "https://news.samsung.com/global/samsung-electronics-announces-fourth-quarter-and-fy-2025-results",
+    "publication": "2026-01-29",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "S1": {
+    "url": "https://news.samsung.com/global/samsung-electronics-announces-first-quarter-2026-results",
+    "publication": "2026-04-30",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "S2": {
+    "url": "https://news.samsung.com/global/samsung-electronics-announces-second-quarter-2026-results",
+    "publication": "2026-07-30",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "S3": {
+    "url": "https://news.samsungsemiconductor.com/global/samsung-electronics-announces-third-quarter-2026-results/",
+    "publication": "2026-10-29",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "K25": {
+    "url": "https://news.skhynix.com/en/sk-hynix-announces-fy25-financial-results/",
+    "publication": "2026-01-28",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "K1": {
+    "url": "https://news.skhynix.com/en/q1-2026-business-results/",
+    "publication": "2026-04-23",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "K2": {
+    "url": "https://news.skhynix.com/en/q2-2026-business-results/",
+    "publication": "2026-07-29",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "K3": {
+    "url": "https://news.skhynix.com/en/q3-2026-business-results/",
+    "publication": "2026-10-28",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "K24": {
+    "url": "https://financialfilings.com/filings/sk-hynix-inc/annual-report/2025/7949878/",
+    "publication": "2025-03 (day unverified)",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "K25KR": {
+    "url": "https://news.skhynix.co.kr/2025-business-results/",
+    "publication": "2026-01-28",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "MU25": {
+    "url": "https://investors.micron.com/news/press-release/2025/Micron-Technology-Inc--Reports-Results-for-the-Fourth-Quarter-and-Full-Year-of-Fiscal-2025-09-23-2025/default.aspx",
+    "publication": "2025-09-23",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "MU26": {
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+    "publication": "2026-10 (day unverified)",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "MUQ3": {
+    "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-Third-Quarter-of-Fiscal-2026/default.aspx",
+    "publication": "2026-06-24",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "MUQ4": {
+    "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/",
+    "publication": "2026-09-30",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "TAM": {
+    "url": "https://cdn.prod.nntech.io/company-events/reports/db021fcd-8311-3262-9c6e-01d26b8570c7/presentation.pdf",
+    "publication": "2025-12-17",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "indexed/extracted text only, no original page verification"
+  },
+  "SR": {
+    "url": "https://samaritan-research.org/data/ai-chip-components-documentation/methodology",
+    "publication": "unknown",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "indexed/extracted text only, no original page verification"
+  },
+  "AM": {
+    "url": "https://www.amecoresearch.com/market-report/high-bandwidth-memory-hbm-market-277174",
+    "publication": "2026-11-12",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "CP": {
+    "url": "https://counterpointresearch.com/cn/insights/global-dram-and-hbm-market-share",
+    "publication": "2026-09-02",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "TF6": {
+    "url": "https://www.trendforce.com/presscenter/news/20260602-13074.html",
+    "publication": "2026-06-02",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "TF9": {
+    "url": "https://www.trendforce.com/presscenter/news/20260929-13255.html",
+    "publication": "2026-09-29",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "TF11": {
+    "url": "https://www.trendforce.com/research/download/RP261105SQ3",
+    "publication": "2026-11-05",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "TF12": {
+    "url": "https://www.trendforce.com/research/download/RP261202QY3",
+    "publication": "2026-12-02",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "TFB": {
+    "url": "https://www.trendforce.com/research/download/RP261119XH3",
+    "publication": "2026-11-19",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "TFF": {
+    "url": "https://www.trendforce.com/news/2026/10/06/news-micron-sees-tighter-memory-supply-through-fy28-when-will-the-big-threes-new-capacity-arrive/",
+    "publication": "2026-10-06",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "KY1": {
+    "url": "https://news.skhynix.com/en/new-facility-investment-for-yongin-semiconductor-cluster/",
+    "publication": "2026-02-25",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "KY2": {
+    "url": "https://news.skhynix.com/en/fab-facility-investment-2026/",
+    "publication": "2026-08-07",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "SEMI": {
+    "url": "https://www.semi.org/en/semi-press-release/worldwide-silicon-wafer-shipments-increase-13.4-percent-year-on-year-in-q3-2026-semi-reports",
+    "publication": "2026-11-04",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "SUMCO": {
+    "url": "https://docs.publicnow.com/viewDoc?filename=83691%5CEXT%5C88A70AA8CD4AB85983BCA2819A21C72E65ADBB13_604772B5F53F965F9A30C6D9C3252F4B2B5591EE.PDF",
+    "publication": "2026-11-11",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "indexed/extracted text only, no original page verification"
+  },
+  "CSIS": {
+    "url": "https://www.csis.org/analysis/beyond-memory-cycle-ai-hbm-and-new-semiconductor-shortage",
+    "publication": "2026-10 (day unverified)",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  },
+  "PACK": {
+    "url": "https://www.trendforce.com/presscenter/news/20260430-13028.html",
+    "publication": "2026-04-30",
+    "checked_kst": "2026-12-09",
+    "next_manual_review": "2026-12-18",
+    "access": "public web result"
+  }
+}
