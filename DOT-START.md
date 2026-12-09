@@ -12,3 +12,6 @@
 
 ## 2026-12-09 Reverse DCF audit
 [Video claim vs v3 independent cash-flow/recovery audit](research/2026-12-09/hbm-price-volume/samsung-reverse-dcf-cycle-audit-2026-12-09.md). Use alongside checkpoint; no original video worksheet obtained.
+
+
+2026-12-09: [WAEDGE PIE expanded assumptions reconciliation](research/2026-12-09/hbm-price-volume/waedge-pie-assumptions-reconciliation-2026-12-09.md). Correct preferred-share uncertainty; test signed reinvestment and Q4 forecast cash; video comparison only. 9 sensitivity rows; no new automation.
