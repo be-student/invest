@@ -10,3 +10,6 @@ metadata:
 
 
 Free-first source catalog (2026-12-09): [public HBM sources](../research/2026-12-09/hbm-price-volume/free-sources.md). Landing pages checked; CSV/API retrieval untested.
+
+
+2026-12-09 free-only follow-up: [public data and access log](../research/2026-12-09/hbm-price-volume/free-public-2026-12-09/README.md). 45 market share records, 6 DRAM revenue rows, 20 HBM4 milestones, 7 official accelerator specs, 60 demand sensitivity rows. Actual qualified HBM shipment and signed 2027 prices still unknown; API direct access failed. No new broker forecasts.

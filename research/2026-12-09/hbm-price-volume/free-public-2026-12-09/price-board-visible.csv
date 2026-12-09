@@ -1,0 +1,5 @@
+generation,data_date,configuration,usd_per_stack,usd_per_Gb,basis,dataset_built,checked_kst,source_url
+"HBM3E","2026-10-02","36 GB","432","1.5","contract report","2026-11-10","2026-12-09","https://market.vlsi.kr/ko/markets/memory/hbm/"
+"HBM4","2026-10-01","36 GB","600","2.08","contract report","2026-11-10","2026-12-09","https://market.vlsi.kr/ko/markets/memory/hbm/"
+"HBM3E","2026-08-31","36 GB","2100","","spot report","2026-11-10","2026-12-09","https://market.vlsi.kr/ko/markets/memory/hbm/"
+"HBM4","2026-08-31","16Hi","3500","","spot report","2026-11-10","2026-12-09","https://market.vlsi.kr/ko/markets/memory/hbm/"

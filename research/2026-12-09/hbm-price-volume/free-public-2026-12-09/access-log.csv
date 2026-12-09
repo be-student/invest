@@ -1,0 +1,9 @@
+provider,url,result,detail,archive_status,checked_kst
+"Silicon Analysts","https://siliconanalysts.com/developers","documentation indexed","anonymous current GET 20/day; history free key preview ~3 points/30 days; pro full history","no key generated","2026-12-09"
+"Silicon Analysts","https://siliconanalysts.com/api/v1/hbm","web open failed","no response body; status unknown","no data archived","2026-12-09"
+"Silicon Analysts","https://siliconanalysts.com/api/v1/market-data/hbm-pricing","web open failed","no response body; status unknown","no data archived","2026-12-09"
+"Silicon Analysts","https://siliconanalysts.com/api/v1/market-data/hbm-market-share","web open failed","no response body; status unknown","no data archived","2026-12-09"
+"Silicon Analysts","https://siliconanalysts.com/api/v1/market-data/cowos-capacity","web open failed","no response body; status unknown","no data archived","2026-12-09"
+"VLSI","https://market.vlsi.kr/ko/markets/memory/hbm/","search indexed; direct open failed","site says 19 prints (11 HBM3E, 8 HBM4); CSV link not exposed","4 latest board entries captured; not 19-row original CSV","2026-12-09"
+"HBM suppliers","https://hbmsuppliers.com/hbm4-suppliers/","search indexed; direct open failed","20 milestone rows visible; CSV link not exposed","20 normalized rows captured; not original CSV","2026-12-09"
+"Semiconductor Hub","https://www.thesemiconhub.com/data","catalog indexed","free key required for HBM dataset","no key generated; no data","2026-12-09"

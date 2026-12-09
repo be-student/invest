@@ -1,0 +1,8 @@
+vendor,product,generation,capacity_per_accelerator,capacity_unit_as_published,bandwidth,bandwidth_unit,stack_count_confirmed,published_or_release,source_url,notes,checked_kst
+"NVIDIA","Rubin","HBM4","288","GB","22","TB/s","","2026-07-21","https://developer.nvidia.com/blog/inside-nvidia-rubin-gpu-architecture-powering-the-era-of-agentic-ai/","maximum; 12Hi; 8x36GB derived only","2026-12-09"
+"AMD","MI455X","HBM4","432","GB","23.3","TB/s","12","2026-07-23","https://www.amd.com/en/products/accelerators/instinct/mi400/mi455x.html","published 12 stacks","2026-12-09"
+"AMD","MI450X","HBM4","288","GB","23.3","TB/s","8","2026-11-12","https://www.amd.com/en/products/specifications/accelerators.html","product table release date","2026-12-09"
+"Google","Ironwood TPU7x","HBM3E","192","GiB","7380","GB/s","8","undated living docs","https://docs.cloud.google.com/tpu/docs/tpu7x","8 stacks per Google blog https://cloud.google.com/blog/products/compute/inside-the-ironwood-tpu-codesigned-ai-stack","2026-12-09"
+"Google","Trillium TPU v6e","HBM","32","GiB","1638","GB/s","","undated living docs","https://docs.cloud.google.com/tpu/docs/tpu7x","physical capacity","2026-12-09"
+"Google","TPU v5p","HBM","95","GiB","2765","GB/s","","undated living docs","https://docs.cloud.google.com/tpu/docs/tpu7x","95 of 96 GiB physical","2026-12-09"
+"AWS","Trainium3","HBM3E","144","GB","4.9","TB/s","","2025-12-02","https://aws.amazon.com/about-aws/whats-new/2025/12/amazon-ec2-trn3-ultraservers/","architecture doc uses 144 GiB; preserve original units https://awsdocs-neuron.readthedocs-hosted.com/en/v2.33.0/about-neuron/arch/neuron-hardware/trainium3.html","2026-12-09"
