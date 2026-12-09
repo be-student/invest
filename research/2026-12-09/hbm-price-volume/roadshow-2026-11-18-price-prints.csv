@@ -1,0 +1,8 @@
+period,product,metric,low,high,unit,evidence,published,checked_kst,source_url
+2026,HBM,blended_ASP,1.67,1.67,USD/Gb,roadshow_press_relay,2026-11-18,2026-12-09,https://www.sotkn.com/wire/trendforce-hbm-prices-122-percent-2027-wafers-wire/
+2027,HBM,blended_ASP,3.7,3.7,USD/Gb,forecast_press_relay,2026-11-18,2026-12-09,https://www.sotkn.com/wire/trendforce-hbm-prices-122-percent-2027-wafers-wire/
+2026,HBM4,ASP_lower_bound,2.05,,USD/Gb,roadshow_press_relay,2026-11-18,2026-12-09,https://www.sotkn.com/wire/trendforce-hbm-prices-122-percent-2027-wafers-wire/
+2027,HBM4,ASP,3,5.5,USD/Gb,forecast_press_relay,2026-11-18,2026-12-09,https://www.sotkn.com/wire/trendforce-hbm-prices-122-percent-2027-wafers-wire/
+2027,HBM4E,asking_lower_bound,5,,USD/Gb,asking_press_relay,2026-11-18,2026-12-09,https://www.sotkn.com/wire/trendforce-hbm-prices-122-percent-2027-wafers-wire/
+2026,HBM4,shipment_share,31,31,percent,basis_unconfirmed_press_relay,2026-11-18,2026-12-09,https://www.sotkn.com/wire/trendforce-hbm-prices-122-percent-2027-wafers-wire/
+2027,HBM4,shipment_share,51,51,percent,basis_unconfirmed_forecast_press_relay,2026-11-18,2026-12-09,https://www.sotkn.com/wire/trendforce-hbm-prices-122-percent-2027-wafers-wire/
