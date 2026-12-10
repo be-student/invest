@@ -1,0 +1,18 @@
+{
+  "checked_kst": "2026-12-11",
+  "samsung": {
+    "url": "https://raw.githubusercontent.com/sjeon87/samsung-price/main/data/005930_kospi_prices.csv",
+    "rows": 330
+  },
+  "sk": {
+    "url": "https://finance.yahoo.com/quote/000660.KS/history/",
+    "rows": 142,
+    "method": "transcribed indexed daily closes; matched trading dates with Samsung"
+  },
+  "failed": [
+    "https://cashlogy.kr/en/samsung-stock",
+    "https://cashlogy.kr/en/sk-hynix-stock",
+    "https://aikstockdata.com/downloads/history"
+  ],
+  "next_check": "manual when full history accessible"
+}

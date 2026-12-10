@@ -19,3 +19,6 @@
 
 ## 2026-12-10 최신 추적
 [양사 가치평가·장기계약·6개 지표](research/2026-12-10/memory-cycle-valuation-and-flow/README.md) — 2028 호황 유지 시나리오와 연말 순현금 포함, 시장가격 독립 산식 검산, 원문 재확인/미확인 구분. [점검 큐](tracking/semiconductor-research-queue.json) D10–D12 수급·신용·ETF 추가. 12/18 Micron 우선.
+
+
+2026-12-11: [Trailing profit exit exploratory backtest](https://github.com/be-student/invest/blob/main/research/2026-12-11/trailing-profit-backtest/README.md). Actual 330 Samsung/142 SK sessions, 960 parameter/entry combinations, 2026 in-sample only; no personal trades or automation. 10–15 year data not yet accessible.
