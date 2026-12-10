@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_kst": "2026-12-09",
+  "updated_kst": "2026-12-10",
   "timezone": "Asia/Seoul",
   "purpose": "Dot/manual research continuation; no new automation or calendar events",
   "rules": [
@@ -943,6 +943,44 @@
       ],
       "verify": "시가총액/자기자본/실제 OP/순익/EPS/BPS/ROE, 원달러; KRX/거래소 공식 가격 우선",
       "recorded_kst": "2026-12-09"
+    },
+    {
+      "id": "D10",
+      "event": "외국인 현물·선물 수급",
+      "cadence": "trading_day",
+      "next_check_kst": "2026-12-10",
+      "priority": "P1",
+      "source_urls": [
+        "https://data.krx.co.kr/"
+      ],
+      "verify": "양사 보통/우선주 1/5/20거래일 현물 금액 및 주식수, 코스피200 선물 순매수/미결제약정; 기준시각/확정 여부",
+      "recorded_kst": "2026-12-10"
+    },
+    {
+      "id": "D11",
+      "event": "신용융자 잔고",
+      "cadence": "trading_day",
+      "next_check_kst": "2026-12-10",
+      "priority": "P1",
+      "source_urls": [
+        "https://freesis.kofia.or.kr/",
+        "https://data.krx.co.kr/"
+      ],
+      "verify": "시장 전체 및 양사별 잔고 금액/주식수/비율, 데이터 지연 및 반대매매",
+      "recorded_kst": "2026-12-10"
+    },
+    {
+      "id": "D12",
+      "event": "레버리지 ETF 잔고·발행좌수",
+      "cadence": "trading_day",
+      "next_check_kst": "2026-12-10",
+      "priority": "P1",
+      "source_urls": [
+        "https://data.krx.co.kr/",
+        "https://www.bis.org/publications/qr-202609/yields-climb-yet-risk-appetite-holds-firm"
+      ],
+      "verify": "국내 양사별 2x ETF 티커, NAV/AUM/발행좌수 및 순설정, 해외 별도; 가격변동과 자금유출 분리",
+      "recorded_kst": "2026-12-10"
     }
   ]
 }

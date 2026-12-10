@@ -2,7 +2,7 @@
 name: release-calendar
 description: "실제 발표일, 예정 발표일, 내부 점검일 및 원문"
 metadata:
-  updated: 2026-12-09
+  updated: 2026-12-10
   timezone: Asia/Seoul
 ---
 
@@ -90,3 +90,6 @@ metadata:
 ## 2026-12-09 메모리·빅테크 검증 일정 확장
 
 [[semiconductor-cycle-checkpoint-2026-12-09]] 및 [기계 판독 점검 큐](../tracking/semiconductor-research-queue.json) 참조. 기존 Ramp/13F 이력 보존. 큐의 발표/점검일은 실제 확인 전에 완료로 처리하지 않는다. 12/10 Broadcom 07:00 KST 콜 및 삼성 IR Tech Tour 공식 일정 추가, 12/18 Micron 06:30 KST 재확인. 2027년 기업 실적·HBM 협상·공장 목표는 구분된 예상 일정이다.
+
+
+2026-12-10: [6개 지표 후속 연구](../research/2026-12-10/memory-cycle-valuation-and-flow/README.md), [JSON 큐](../tracking/semiconductor-research-queue.json)에 D10–D12 일별 수급·신용·ETF 점검 추가. 실제 자동화 추가 아님.

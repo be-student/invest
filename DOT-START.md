@@ -1,6 +1,6 @@
 # Dot — 투자 연구 시작점
 
-갱신: 2026-12-09 KST. 이 파일은 실행 중인 자동화가 아니라 수동/연결된 Dot을 위한 진입점이다.
+갱신: 2026-12-10 KST. 이 파일은 실행 중인 자동화가 아니라 수동/연결된 Dot을 위한 진입점이다.
 
 1. [연구 재개 체크포인트](wiki/semiconductor-cycle-checkpoint-2026-12-09.md)
 2. [발표 및 점검 큐 JSON](tracking/semiconductor-research-queue.json)
@@ -15,3 +15,7 @@
 
 
 2026-12-09: [WAEDGE PIE expanded assumptions reconciliation](research/2026-12-09/hbm-price-volume/waedge-pie-assumptions-reconciliation-2026-12-09.md). Correct preferred-share uncertainty; test signed reinvestment and Q4 forecast cash; video comparison only. 9 sensitivity rows; no new automation.
+
+
+## 2026-12-10 최신 추적
+[양사 가치평가·장기계약·6개 지표](research/2026-12-10/memory-cycle-valuation-and-flow/README.md) — 2028 호황 유지 시나리오와 연말 순현금 포함, 시장가격 독립 산식 검산, 원문 재확인/미확인 구분. [점검 큐](tracking/semiconductor-research-queue.json) D10–D12 수급·신용·ETF 추가. 12/18 Micron 우선.

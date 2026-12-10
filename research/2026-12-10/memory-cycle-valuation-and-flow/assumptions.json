@@ -1,0 +1,59 @@
+{
+  "recorded_kst": "2026-12-10",
+  "companies": [
+    {
+      "company": "Samsung",
+      "peak": 523.157,
+      "cash": 245,
+      "r": 0.1008,
+      "shares": 6.52,
+      "norm": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "q3cash": 197.6
+    },
+    {
+      "company": "SK hynix",
+      "peak": 406.431,
+      "cash": 120,
+      "r": 0.12,
+      "shares": 0.705,
+      "norm": [
+        20,
+        40,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "q3cash": 98.7
+    }
+  ],
+  "hold": [
+    0.5,
+    0.8,
+    1
+  ],
+  "stress_2029_2030": 0.1,
+  "recovery_years": [
+    2031,
+    2032,
+    2033,
+    2034,
+    2035
+  ],
+  "fcf_conversion": [
+    0.5,
+    0.65,
+    0.75
+  ],
+  "terminal_growth": 0,
+  "price_independent": true,
+  "year_end_cash_status": "estimate; prior bridge not freshly verified"
+}

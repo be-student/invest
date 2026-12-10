@@ -2,7 +2,7 @@
 name: check-log
 description: "append-only 원문 점검 결과 및 문서 갱신 이력"
 metadata:
-  updated: 2026-12-09
+  updated: 2026-12-10
   timezone: Asia/Seoul
 ---
 
@@ -22,3 +22,5 @@ metadata:
 | 2026-12-09 | HBM price / capacity | UPDATED | 102 수치, 12 가격 행, 20 출처; 실제 계약/투입량 비공개, 06.ai 직접 접속 실패. 기존 모형 재검증 필요 | 2026-12-18 수동 |
 
 | 2026-12-09 | DOT-CHECKPOINT | UPDATED | 삼성 IR/Broadcom/Micron/FRED/SEC/TrendForce 공개 일정·요약 재확인, 기존 연구 연결; 나머지 예상 일정은 이관 | 2026-12-10 |
+
+| 2026-12-10 | MEMORY-CYCLE-FLOW | UPDATED/PARTIAL | SK/Micron 계약, TrendForce 12/9 가격, KRX 보도, BIS 원문 재확인; 양사 가치 산식 검산; CapEx/신용/ETF 원자료 미재확인 | 2026-12-10, 2026-12-18 |
