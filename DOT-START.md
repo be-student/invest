@@ -25,3 +25,6 @@
 
 
 2026-12-11: [Adaptive exit exploration](https://github.com/be-student/invest/blob/main/research/2026-12-11/adaptive-exit-backtest/README.md). 3240 correlated common-window variants; close-volatility, ratchet, peak-vol, MA, channel, combo. Not independent validation. No new automation.
+
+
+2026-12-11: [Historical exit validation](research/2026-12-11/historical-exit-validation/README.md) — 7680 open-fill and 384 next-close variations, previous memory cycles, true-range and relative-strength tests. No automation.

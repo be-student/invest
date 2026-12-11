@@ -1,0 +1,8 @@
+{
+  "oldS": "https://raw.githubusercontent.com/SEUNGTO/pension/b8a3eb4db853820a00e234a2b99acbaee42f497b/price/005930.csv",
+  "oldH": "https://raw.githubusercontent.com/SEUNGTO/pension/b8a3eb4db853820a00e234a2b99acbaee42f497b/price/000660.csv",
+  "newS": "https://raw.githubusercontent.com/hobbiespark/autoStock/eb485f5bb7edd85edc6fe38f57c9086a49602ade/aiDoc/market-data/005930.csv",
+  "newH": "https://raw.githubusercontent.com/hobbiespark/autoStock/eb485f5bb7edd85edc6fe38f57c9086a49602ade/aiDoc/market-data/000660.csv",
+  "idxO": "https://raw.githubusercontent.com/GauravJaypatre/Cross-Market-Strategy/ba338e4167cb08be053a7425a70bd477dcb028e5/data/KS11.csv",
+  "idxN": "https://raw.githubusercontent.com/Oblivion783/macro-quant-lab/d2001e88e5961635a125216dfa6c6a9a7e14ddd4/data/history/KOSPI.csv"
+}
