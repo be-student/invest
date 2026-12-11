@@ -22,3 +22,6 @@
 
 
 2026-12-11: [Trailing profit exit exploratory backtest](https://github.com/be-student/invest/blob/main/research/2026-12-11/trailing-profit-backtest/README.md). Actual 330 Samsung/142 SK sessions, 960 parameter/entry combinations, 2026 in-sample only; no personal trades or automation. 10–15 year data not yet accessible.
+
+
+2026-12-11: [Adaptive exit exploration](https://github.com/be-student/invest/blob/main/research/2026-12-11/adaptive-exit-backtest/README.md). 3240 correlated common-window variants; close-volatility, ratchet, peak-vol, MA, channel, combo. Not independent validation. No new automation.
