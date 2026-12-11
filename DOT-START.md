@@ -28,3 +28,6 @@
 
 
 2026-12-11: [Historical exit validation](research/2026-12-11/historical-exit-validation/README.md) — 7680 open-fill and 384 next-close variations, previous memory cycles, true-range and relative-strength tests. No automation.
+
+
+2026-12-11: [Liquidity and earnings stress](https://github.com/be-student/invest/blob/main/research/2026-12-11/liquidity-earnings-stress/README.md) — independent 2027/28 OP cuts and discount-rate sensitivity, 882 scenarios; Nscale temporary funding pause, not confirmed contract cancellation. Baseline unchanged, no automation.

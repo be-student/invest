@@ -1,0 +1,36 @@
+{
+  "companies": [
+    {
+      "n": "Samsung",
+      "peak": 523.157,
+      "cash": 245,
+      "r": 0.1008,
+      "shares": 6.52,
+      "norm": [
+        60,
+        80,
+        100
+      ]
+    },
+    {
+      "n": "SK hynix",
+      "peak": 406.431,
+      "cash": 120,
+      "r": 0.12,
+      "shares": 0.705,
+      "norm": [
+        40,
+        60,
+        80,
+        100
+      ]
+    }
+  ],
+  "cash_status": "estimated",
+  "fcf": 0.65,
+  "stress_2029_30": "10% of original uncut 2027",
+  "normal_recovery": "2031-35 linear",
+  "terminal_growth": 0,
+  "checked_kst": "2026-12-11",
+  "next_check": "2026-12-18"
+}
