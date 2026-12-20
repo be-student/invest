@@ -2,7 +2,7 @@
 
 작성일: 2026-12-20 (KST). 교육·연구용 계산 도구이며 매매 추천이나 자동매매가 아니다. 실제 시세나 개인 포지션은 포함하지 않는다.
 
-AI·반도체 종목 연구에서 옵션을 다룰 때(예: 13F의 콜 보유 해석, 커버드콜·스프레드 손익 검토) 공통으로 쓰는 계산을 한곳에 모았다. 외부 의존성 없이 Node.js 22 표준 라이브러리만 쓴다.
+AI·반도체 종목 연구에서 옵션을 다룰 때(예: 13F의 콜 보유 해석, 커버드콜·스프레드 손익 검토) 공통으로 쓰는 계산을 한곳에 모았다. TypeScript(strict)로 작성했고, Node.js 22.18+의 타입 제거 실행으로 빌드 없이 바로 돌아간다. 런타임 의존성은 없다.
 
 ## 개념 요약
 
@@ -23,24 +23,42 @@ AI·반도체 종목 연구에서 옵션을 다룰 때(예: 13F의 콜 보유 �
 
 ## 사용법
 
-```js
-const bs = require('./options/black-scholes.js');
+```ts
+import { impliedVol, price, greeks, strategyPnlAtExpiry, type Leg } from "./options/black-scholes.ts";
 
-const opt = { type: 'call', spot: 100, strike: 110, t: 0.25, r: 0.04, q: 0, sigma: 0.5 };
-bs.price(opt);        // 이론 프리미엄(주당)
-bs.greeks(opt);       // { delta, gamma, vega(1%p), theta(1일), rho(1%p) }
-bs.impliedVol({ ...opt, sigma: undefined }, 6.2); // 시장가 6.2의 내재변동성
+const opt = { type: "call", spot: 100, strike: 110, t: 0.25, r: 0.04, q: 0, sigma: 0.5 } as const;
+price(opt); // 이론 프리미엄(주당)
+greeks(opt); // { delta, gamma, vega(1%p), theta(1일), rho(1%p) }
+const { sigma: _, ...market } = opt;
+impliedVol(market, 6.2); // 시장가 6.2의 내재변동성
 
 // 커버드콜 만기 손익 (주식 100주 매입가 100, 110 콜 1계약 매도 프리미엄 3)
-bs.strategyPnlAtExpiry([
-  { type: 'stock', side: 'long', premium: 100, quantity: 100 },
-  { type: 'call', side: 'short', strike: 110, premium: 3, multiplier: 100 },
-], 125); // 1300
+const coveredCall: readonly Leg[] = [
+  { type: "stock", side: "long", entryPrice: 100, quantity: 100 },
+  { type: "call", side: "short", strike: 110, premium: 3, multiplier: 100 },
+];
+strategyPnlAtExpiry(coveredCall, 125); // 1300
 ```
 
 입력 단위: `t`는 연 단위(90일 ≈ 90/365), `r`·`q`·`sigma`는 소수(5% = 0.05).
 
-테스트: `node --test options/test/*.test.js`
+`Leg`는 `type`으로 구분하는 유니온 타입이다. 옵션 leg는 `strike`·`premium`, 주식 leg는 `entryPrice`가 필수이며, 잘못 섞으면 컴파일 단계에서 오류가 난다.
+
+## 개발 검사
+
+```sh
+npm ci
+npm run check   # 포맷 → 타입체크 → 린트 → 테스트를 한 번에
+```
+
+| 스크립트 | 내용 |
+|---|---|
+| `typecheck` | `tsc --noEmit`. `strict`에 `noUncheckedIndexedAccess`, `exactOptionalPropertyTypes`, `noPropertyAccessFromIndexSignature`, 미사용 변수·인자 금지 등을 더했다 |
+| `lint` | ESLint `--max-warnings=0`. typescript-eslint `strictTypeChecked`·`stylisticTypeChecked`, unicorn 추천 규칙, 반환 타입 명시·switch 망라 검사·`strict-boolean-expressions` 등 |
+| `format:check` | Prettier |
+| `test` | `node --test` (타입 오류를 기대하는 `@ts-expect-error` 테스트 포함) |
+
+GitHub Actions(`.github/workflows/check.yml`)가 PR과 main 푸시마다 같은 검사를 실행한다. 과거 연구 아카이브(`research/`, `scripts/`)는 당시 결과 재현용 원본이라 검사 대상에서 뺐다.
 
 ## 가정과 한계
 
