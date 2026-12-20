@@ -1,0 +1,9 @@
+# 과거 연구 아카이브와 데이터는 원본 그대로 보존한다.
+research/
+sources/
+scripts/
+tracking/
+wiki/
+*.md
+*.csv
+package-lock.json

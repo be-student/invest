@@ -213,3 +213,6 @@ Amazon 2026 Q3 SEC 공시 [S17]: 2026 현금 CapEx 약 $220B 전망. Alphabet 20
 ## Dot 연구 재개 (2026-12-09 KST)
 
 [DOT-START.md](DOT-START.md)에서 최신 검증 일정, 연구 가설, 원자료, 모델, 갱신 규칙을 한 번에 찾을 수 있다. [발표/점검 큐 JSON](tracking/semiconductor-research-queue.json). 자동화 추가 없음.
+
+
+2026-12-20: [옵션 기초 계산기](options/README.md) — 콜/풋 프리미엄(Black-Scholes), 그릭스, 내재변동성, 만기 손익·손익분기, 테스트 포함. 교육·연구용, 자동매매 없음.
